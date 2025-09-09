@@ -82,7 +82,7 @@ This project is an end-to-end machine learning application that explores job pos
 1. **Clone the project**
 
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/7skaliahmed07/AI-Jobs-Insight_NL
    cd AI-Job-Insights_NL
    ```
 
