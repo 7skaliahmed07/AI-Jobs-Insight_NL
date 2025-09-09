@@ -1,0 +1,1001 @@
+id,title,company,location,description,salary
+1,Data Scientist,Acme BV,Amsterdam,"Machine learning, Python, SQL. Experience with sklearn and deployment.",65000
+2,Data Engineer,DataWorks,Rotterdam,"ETL, Airflow, Python, PostgreSQL, cloud experience.",60000
+3,Machine Learning Engineer,NeoTech,Utrecht,"Deep learning, PyTorch, model serving, Docker.",70000
+4,Business Intelligence Analyst,InsightCo,The Hague,"SQL, Tableau, stakeholder communication.",52000
+5,Data Analyst,NumbersNL,Eindhoven,"Python, pandas, Excel, visualization.",48000
+6,Senior Data Scientist,AnalyticsHub,Amsterdam,"Lead projects, mentor juniors, advanced NLP, cloud architecture.",85000
+7,Cloud Data Engineer,SkyData,Amsterdam,"Building data platforms on AWS (Redshift, S3, Glue).",72000
+8,Marketing Data Analyst,GrowthBv,Rotterdam,"Analyze campaign performance, Google Analytics, CRM data.",47000
+9,Data Architect,SystemDesign BV,Utrecht,"Design enterprise data models, ensure governance and security.",78000
+10,Junior Data Analyst,StartUpNow,Amsterdam,"SQL, basic Python, support senior analysts. Learning opportunity.",38000
+11,BI Developer,DashVis,The Hague,"Develop and maintain Tableau/Power BI dashboards, optimize SQL queries.",55000
+12,Data Product Manager,DataVision,Amsterdam,"Define data product roadmap, work with engineers and stakeholders.",75000
+13,ETL Developer,FlowTech,Eindhoven,"Design and build ETL pipelines, troubleshoot data integration issues.",58000
+14,AI Research Scientist,FutureLabs,Amsterdam,"PhD required. Publish research, develop novel algorithms.",90000
+15,Data Governance Specialist,SecureData,The Hague,"Implement data policies, GDPR compliance, data cataloging.",62000
+16,Finance Data Analyst,BankPlus,Rotterdam,"Financial reporting, risk modeling, SQL, Excel mastery.",53000
+17,MLOps Engineer,AutomateML,Utrecht,"CI/CD for ML models, Kubernetes, monitor model performance.",71000
+18,Head of Data,StrategyCorp,Amsterdam,"Lead entire data department, define strategy, report to C-level.",110000
+19,Data Analytics Consultant,ConsultGroup,Amsterdam,"Advise clients on data strategy, tools, and implementation.",68000
+20,Data Entry Clerk,OfficeAdmin BV,Groningen,"Accurate data input, maintain database records. Entry-level.",30000
+21,Data Scientist,HealthTechNL,Leiden,"Apply ML to healthcare data, strong statistics, Python/R.",66000
+22,Senior Data Engineer,PlatformX,Amsterdam,"Scalable distributed systems, Spark, Kafka, mentoring.",82000
+23,Product Data Analyst,E-CommerceCo,Amsterdam,"A/B testing, user behavior analysis, SQL, Python.",59000
+24,Database Administrator,DBPro,Utretch,"Manage PostgreSQL/MySQL databases, performance tuning, backups.",57000
+25,Computer Vision Engineer,VisionSystems,Eindhoven,"Image processing, OpenCV, TensorFlow, embedded systems.",73000
+26,People Data Analyst,HR Insights,Amsterdam,"Analyze HR metrics, attrition, performance data. Tableau.",51000
+27,Quantitative Analyst,FinanceQuant,Rotterdam,"Develop algorithmic trading strategies, strong math.",95000
+28,Data Journalist,NewsDigest,Amsterdam,"Find stories in data, R/Python for analysis, visualization.",45000
+29,Data Quality Analyst,PrecisionData,The Hague,"Profiling, cleansing, validating data. Attention to detail.",49000
+30,Junior ML Engineer,LearnTech,Amsterdam,"Support senior team, data preprocessing, model testing.",52000
+31,CRM Data Analyst,SalesForceNL,Rotterdam,"Manage Salesforce data integrity, generate sales reports.",50000
+32,Supply Chain Analyst,LogisticsPlus,Eindhoven,"Optimize logistics with data, forecasting, SQL, Excel.",54000
+33,Data Science Intern,TechInnovate,Amsterdam,"Current student. Assist on projects, learn ML tools. Stipend.",22000
+34,Big Data Engineer,DataLake Inc.,Amsterdam,"Hadoop, Spark, Hive. Process large-scale datasets.",76000
+35,BI Analyst,RetailAnalytics,Amsterdam,"Analyze sales data, inventory levels, customer trends.",48500
+36,Data Strategist,NextLevelData,Amsterdam,"Align data initiatives with business goals, stakeholder management.",69000
+37,Data Migration Specialist,SwitchSolutions,Utrecht,"Plan and execute data migration between systems.",61000
+38,Research Data Analyst,UniversityNL,Leiden,"Support academic research, statistical analysis (SPSS/R).",44000
+39,Senior BI Analyst,DecisionMakers,The Hague,"Lead analytics projects, advanced dashboarding, storytelling.",63000
+40,Data Privacy Officer,SafeData EU,Amsterdam,"Ensure GDPR compliance, conduct privacy impact assessments.",67000
+41,Data Scientist,EnergyOpt,Arnhem,"Optimize energy grids using time-series forecasting.",64000
+42,Data Engineer,TravelData,Rotterdam,"Build data pipelines for booking and customer behavior data.",62000
+43,ML Engineer,RoboStart,Eindhoven,"Develop ML models for robotics applications, C++, Python.",68000
+44,BI Analyst,HealthCare BI,The Hague,"Hospital data analysis, patient outcomes, operational efficiency.",55000
+45,Data Analyst,CustomerInsight,Amsterdam,"Segment customers, analyze lifetime value, SQL, Python.",51000
+46,Lead Data Engineer,ScaleUp Tech,Amsterdam,"Architect data infrastructure, lead team of engineers.",95000
+47,Data Visualization Expert,VisualFocus,Utrecht,"Specialist in D3.js, Tableau, creating compelling visuals.",60000
+48,Data Analyst,RealEstateData,Amsterdam,"Analyze property market trends, pricing models.",49000
+49,Data Steward,QualityData BV,The Hague,"Manage metadata, data lineage, support data users.",53000
+50,Junior Data Engineer,PipeBuilders,Rotterdam,"Build and maintain Airflow DAGs, Python, SQL.",47000
+51,Data Scientist,RecommendPro,Amsterdam,"Build and optimize recommendation systems.",71000
+52,Analytics Engineer,ModernStack,Amsterdam,"dbt, Snowflake, BigQuery. Transform data for analytics.",66000
+53,NLP Engineer,TextMasters,Utrecht,"Text analysis, transformer models, spaCy, Hugging Face.",74000
+54,BI Developer,InsightFactory,The Hague,"Power BI development, DAX, data modeling.",56000
+55,Data Analyst,OperationsNL,Eindhoven,"Analyze operational efficiency, process mining.",48000
+56,Senior Data Scientist,Fortune500 NL,Amsterdam,"Solve complex business problems, deploy ML at scale.",88000
+57,Data Engineer,AdTechData,Amsterdam,"Process real-time bidding data, Kafka, Go.",78000
+58,Data Analyst,SportsAnalytics,Rotterdam,"Analyze player performance, game statistics.",46000
+59,Data Manager,DepartmentX,The Hague,"Oversee department's data assets, tools, and analysts.",65000
+60,Data Annotation Specialist,AILabel,Utrecht,"Prepare and label data for AI training.",35000
+61,Data Scientist,FraudShield,Amsterdam,"Develop ML models for fraud detection.",72000
+62,Data Warehouse Developer,StoreItAll,Eindhoven,"Design and maintain Kimball-style data warehouse.",59000
+63,AI Engineer,SmartSolutions,Amsterdam,"Build end-to-end AI applications, cloud services.",70000
+64,BI Analyst,MarketingIQ,Amsterdam,"Measure marketing ROI, multi-touch attribution.",52000
+65,Data Analyst,PolicyResearch,The Hague,"Data analysis for public policy recommendations.",47000
+66,Principal Data Scientist,InnovationLab,Amsterdam,"Set technical direction, research new methodologies.",105000
+67,Data Reliability Engineer,StableData,Rotterdam,"Ensure uptime and quality of data pipelines.",73000
+68,Data Scientist,ClimateResearch,Wageningen,"Apply data science to environmental and climate data.",58000
+69,Data Engineer,MusicStreamCo,Amsterdam,"Process user listening data, event streams.",65000
+70,Data Governance Analyst,ComplianceCorp,The Hague,"Document data flows, classify data sensitivity.",54000
+71,Data Analyst,PricingStrategy,Amsterdam,"Develop dynamic pricing models, competitive analysis.",56000
+72,Data Engineer,FinTechScaleUp,Rotterdam,"Build data infrastructure for financial transactions.",68000
+73,ML Scientist,AdvancedAI,Utrecht,"Research new deep learning architectures.",80000
+74,BI Consultant,AdvisoryFirm,Amsterdam,"Client-facing role, implement BI solutions.",62000
+75,Data Entry Specialist,DataFlow BV,Groningen,"High-volume data processing, quality checks.",32000
+76,Data Scientist,eCommerceGiant,Amsterdam,"Personalization and search ranking algorithms.",75000
+77,Senior Data Engineer,DataPlatformInc,Amsterdam,"Tech lead for data platform team.",86000
+78,Product Data Scientist,UserGrowth,Amsterdam,"Causal inference, experimentation (A/B testing).",77000
+79,Database Developer,SQLExperts,Utrecht,"Write complex stored procedures, optimize queries.",61000
+80,Data Translator,BusinessLink,The Hague,"Bridge between technical teams and business stakeholders.",58000
+81,Data Scientist,PharmaData,Leiden,"Clinical trial data analysis, bioinformatics experience.",69000
+82,Data Engineer,InternetProvider,Amsterdam,"Network data analysis, predict outages.",63000
+83,Computer Vision Engineer,ManufacturingAI,Eindhoven,"Quality control using CV for automated production.",71000
+84,BI Analyst,SalesOperations,Rotterdam,"Support sales team with forecasts and performance dashboards.",53000
+85,Data Analyst,HR Tech,Amsterdam,"People analytics, talent acquisition metrics.",50000
+86,Cloud Data Architect,AWSPartner,Amsterdam,"Design cloud data solutions for clients.",92000
+87,Data Analyst,CustomerSupport,Amsterdam,"Analyze ticket data, response times, customer satisfaction.",45000
+88,Data Migration Engineer,SystemOverhaul,Utrecht,"Legacy system migration to modern cloud platform.",64000
+89,Data Science Manager,TeamBuilder,Amsterdam,"Manage a team of 5 data scientists, project planning.",90000
+90,Data Analyst,SupplyChain,Groningen,"Track shipments, inventory forecasting.",47000
+91,Data Scientist,SocialMediaCo,Amsterdam,"Analyze user engagement, network analysis.",73000
+92,Data Engineer,RealTimeAnalytics,Rotterdam,"Stream processing with Flink or Spark Streaming.",69000
+93,ML Engineer,AutonomousSystems,Delft,"Perception and decision-making algorithms for autonomous vehicles.",78000
+94,BI Developer,HealthcareBI,The Hague,"Build reports for patient and operational data.",57000
+95,Data Analyst,FinanceDepartment,Rotterdam,"Budget analysis, forecasting, financial reporting.",52000
+96,Director of Data,EnterpriseNL,Amsterdam,"Oversee all data and analytics functions.",120000
+97,Data Engineer,IoTDataHub,Eindhoven,"Process high-frequency sensor data from IoT devices.",67000
+98,Data Analyst,RetailChain,Amsterdam,"Point-of-sale data analysis, inventory management.",49000
+99,Data Modeler,DesignData,Utrecht,"Create conceptual, logical, and physical data models.",60000
+100,Junior Data Scientist,AIStartup,Amsterdam,"Build and test ML models under guidance.",55000
+101,Data Scientist,CybersecurityAI,Amsterdam,"Anomaly detection in network traffic.",74000
+102,Data Engineer,ScaleUpData,Rotterdam,"Build scalable data pipelines for growing startup.",65000
+103,AI Product Manager,AIVentures,Amsterdam,"Define product requirements for AI-powered features.",80000
+104,BI Analyst,EnergySector,The Hague,"Analyze energy consumption and production data.",55000
+105,Data Analyst,Transportation,Amsterdam,"Public transport data, optimize routes and schedules.",50000
+106,Lead Machine Learning Engineer,MLFactory,Amsterdam,"Lead the development of core ML platform.",97000
+107,Data Engineer,PaymentSystems,Amsterdam,"Process secure financial transaction data.",71000
+108,Data Analyst,Environmental,The Hague,"Sustainability metrics, carbon footprint analysis.",48000
+109,Data Warehouse Architect,EnterpriseDW,Utrecht,"Design and manage large-scale enterprise data warehouse.",85000
+110,Data Quality Engineer,CleanData BV,Eindhoven,"Build automated tests for data quality and validation.",58000
+111,Data Scientist,ContentRecommend,Amsterdam,"NLP for content tagging and user recommendations.",70000
+112,Analytics Engineer,ModernDataStack,Rotterdam,"Implement and maintain dbt projects, data testing.",67000
+113,Deep Learning Engineer,VisionTech,Amsterdam,"Develop advanced computer vision models.",76000
+114,Senior BI Developer,DashboardPro,The Hague,"Complex data modeling and interactive dashboards.",64000
+115,Data Analyst,PricingTeam,Amsterdam,"Competitor price monitoring, price elasticity modeling.",54000
+116,Principal Data Engineer,DataInfraLead,Amsterdam,"Set technical standards for data engineering.",100000
+117,Data Engineer,TelecomData,Amsterdam,"Analyze call data records, network performance.",66000
+118,Data Analyst,MarketResearch,Amsterdam,"Survey data analysis, statistical significance testing.",51000
+119,Data Governance Manager,PolicyOffice,The Hague,"Develop and enforce data governance framework.",75000
+120,Data Annotation Lead,AITraining,Utrecht,"Manage team of annotators, ensure label quality.",42000
+121,Data Scientist,RiskModeling,Rotterdam,"Credit risk modeling, regulatory experience.",72000
+122,Data Engineer,LogisticsData,Eindhoven,"Build pipelines for shipment tracking and logistics data.",62000
+123,ML Engineer,SpeechRecognition,Amsterdam,"Develop ASR models, audio signal processing.",77000
+124,BI Analyst,E-commerceBI,Amsterdam,"Web analytics, conversion funnel analysis.",56000
+125,Data Analyst,NonProfit,The Hague,"Impact measurement, donor data analysis.",43000
+126,Head of Machine Learning,AIDivision,Amsterdam,"Lead AI research and engineering teams.",115000
+127,Data Engineer,CloudFirst,Amsterdam,"Build infrastructure-as-code for data platforms (Terraform).",73000
+128,Data Scientist,GenomicsNL,Leiden,"Work with DNA sequencing data, bioinformatics tools.",68000
+129,Data Modeler,FinanceSys,Rotterdam,"Design data models for trading and risk systems.",61000
+130,Data Analyst,CustomerSuccess,Amsterdam,"Churn analysis, customer health scores.",52000
+131,Data Scientist,SearchQuality,Amsterdam,"Improve search algorithm relevance and ranking.",75000
+132,Senior Data Engineer,DataPipelines,Amsterdam,"Optimize and monitor high-throughput data pipelines.",82000
+133,Product Analyst,AppDevelopment,Utrecht,"Analyze user engagement and feature usage.",58000
+134,BI Developer,HRSystems,The Hague,"Build HR dashboards for headcount and diversity.",54000
+135,Data Analyst,QualityControl,Eindhoven,"Statistical process control, manufacturing data.",49000
+136,Chief Data Officer,GlobalCorp,Amsterdam,"Executive role for entire data strategy and assets.",140000
+137,Data Engineer,SensorNetwork,Amsterdam,"Process real-time data from environmental sensors.",64000
+138,Data Analyst,SalesForecasting,Rotterdam,"Time-series forecasting for sales data.",53000
+139,Data Catalog Specialist,MetadataMgmt,The Hague,"Manage data catalog tool (e.g., Collibra, Alation).",59000
+140,Junior Data Engineer,DataFoundations,Utrecht,"Assist with pipeline maintenance, monitoring.",45000
+141,Data Scientist,BehavioralAI,Amsterdam,"Model user behavior and preferences.",71000
+142,Data Engineer,VideoStreaming,Amsterdam,"Process video usage data, content performance.",69000
+143,AI Research Engineer,LabAI,Delft,"Implement research papers into production code.",78000
+144,Senior BI Analyst,FinancialServices,The Hague,"Regulatory reporting, risk dashboards.",66000
+145,Data Analyst,Procurement,Amsterdam,"Supplier analysis, spend analytics.",50000
+146,Lead Data Analyst,AnalyticsTeam,Amsterdam,"Manage a team of data analysts, prioritize projects.",75000
+147,Data Engineer,EventProcessing,Rotterdam,"Design event-driven data architecture.",70000
+148,Data Analyst,AcademicLibrary,Leiden,"Analyze resource usage, research trends.",42000
+149,Data Warehouse Developer,RetailDW,Eindhoven,"Develop and maintain retail data mart.",60000
+150,Data Privacy Analyst,LegalTech,Amsterdam,"Assist with data subject access requests (DSAR).",55000
+151,Data Scientist,AdTargeting,Amsterdam,"Develop models for optimal ad placement.",73000
+152,Analytics Engineer,StartupData,Rotterdam,"Own the entire analytics stack for a small team.",62000
+153,NLP Scientist,LanguageTech,Utrecht,"Research and develop new NLP methodologies.",82000
+154,BI Developer,SportsOrg,The Hague,"Performance dashboards for athletes and coaches.",52000
+155,Data Analyst,FleetManagement,Amsterdam,"Vehicle telematics data, optimize routes.",51000
+156,VP of Data,UnicornScaleUp,Amsterdam,"Lead data for a high-growth company.",130000
+157,Data Engineer,BlockchainData,Amsterdam,"On-chain data analysis, ETL for blockchain.",75000
+158,Data Analyst,HealthInsurance,The Hague,"Claims data analysis, fraud detection.",54000
+159,Data Modeler,ERPImplementation,Utrecht,"Design data models for new ERP system (SAP/Oracle).",63000
+160,Data Analyst,RealTimeOps,Amsterdam,"Monitor real-time operations data, alerting.",49000
+161,Data Scientist,SupplyChainAI,Eindhoven,"Predictive logistics, demand forecasting.",68000
+162,Data Engineer,APIIntegration,Rotterdam,"Build pipelines from various REST APIs.",61000
+163,ML Engineer,RecommendationSys,Amsterdam,"Build and serve real-time recommendation models.",74000
+164,BI Analyst,OperationsTeam,Amsterdam,"Operational KPIs, efficiency reporting.",55000
+165,Data Analyst,PublicHealth,The Hague,"Population health data, disease outbreak tracking.",47000
+166,Principal Data Architect,EnterpriseScale,Amsterdam,"Define long-term data architecture vision.",98000
+167,Data Engineer,DataSciencePlatform,Amsterdam,"Build internal tools for data scientists.",72000
+168,Data Scientist,MaterialScience,Arnhem,"Research data analysis for new materials.",66000
+169,Data Governance Analyst,DataLineage,The Hague,"Map and document end-to-end data lineage.",56000
+170,Data Analyst,DigitalMarketing,Amsterdam,"Web traffic analysis, SEO performance.",50000
+171,Data Scientist,CustomerLTV,Amsterdam,"Predict customer lifetime value and churn.",70000
+172,Senior Data Engineer,DataInfrastructure,Amsterdam,"Build and scale core data infrastructure.",84000
+173,Product Data Analyst,GrowthTeam,Utrecht,"Analyze funnels, user acquisition, retention.",60000
+174,BI Developer,ExecutiveDashboards,The Hague,"Create dashboards for C-level executives.",61000
+175,Data Analyst,FacilityManagement,Eindhoven,"Space utilization, energy consumption data.",46000
+176,Director of Data Science,ResearchGroup,Amsterdam,"Manage a team of research scientists.",105000
+177,Data Engineer,DataLakehouse,Amsterdam,"Implement Delta Lake/Iceberg on cloud storage.",73000
+178,Data Analyst,InvestmentFirm,Rotterdam,"Analyze potential investments, market data.",57000
+179,Data Steward,MasterDataMgmt,The Hague,"Manage core master data (Customers, Products).",54000
+180,Junior Data Analyst,MarketingTeam,Utrecht,"Support campaign analysis and reporting.",40000
+181,Data Scientist,NaturalLanguage,Amsterdam,"Develop chatbots and conversational AI.",72000
+182,Data Engineer,DataQualityTeam,Rotterdam,"Build data quality monitoring frameworks.",64000
+183,Computer Vision Engineer,ARVRCompany,Amsterdam,"3D reconstruction, augmented reality applications.",77000
+184,BI Analyst,CustomerService,The Hague,"Contact center performance, agent efficiency.",53000
+185,Data Analyst,EventPlanning,Amsterdam,"Analyze attendance, feedback, and engagement.",45000
+186,Head of Data Engineering,TechDivision,Amsterdam,"Manage all data engineering teams and roadmap.",112000
+187,Data Engineer,StreamingAudio,Amsterdam,"Process music listening data for royalties.",65000
+188,Data Scientist,AgriculturalTech,Wageningen,"Precision agriculture, satellite imagery analysis.",62000
+189,Data Modeler,DataVaultPro,Utrecht,"Implement Data Vault 2.0 modeling methodology.",65000
+190,Data Analyst,ComplianceMonitoring,The Hague,"Monitor transactions for suspicious activity.",55000
+191,Data Scientist,ImageRecognition,Amsterdam,"Develop models for image classification and detection.",74000
+192,Analytics Engineer,DataOpsTeam,Rotterdam,"CI/CD for data models, version control (git).",68000
+193,AI Engineer,EdgeComputing,Eindhoven,"Deploy and optimize models for edge devices.",71000
+194,BI Developer,SalesAnalytics,Amsterdam,"Pipeline analysis, sales forecasting dashboards.",57000
+195,Data Analyst,ProductFeedback,Utrecht,"Analyze user feedback, feature requests.",48000
+196,Chief Analytics Officer,CorporationNL,Amsterdam,"Executive responsible for analytics insights.",135000
+197,Data Engineer,TimeSeriesDB,Amsterdam,"Specialize in time-series databases (InfluxDB, Timescale).",69000
+198,Data Analyst,SocialResearch,The Hague,"Analyze social trends and survey data.",46000
+199,Data Catalog Administrator,GovernanceTool,Utrecht,"Administer and configure data catalog software.",58000
+200,Data Analyst,TalentAcquisition,Amsterdam,"Recruiting metrics, time-to-hire, source effectiveness.",51000
+201,Data Scientist,PersonalizationEng,Amsterdam,"Real-time personalization engine for users.",76000
+202,Data Engineer,DataMeshTeam,Rotterdam,"Implement data mesh architecture principles.",78000
+203,ML Engineer,FraudDetection,Amsterdam,"Real-time fraud scoring and model serving.",75000
+204,BI Analyst,SupplyChainBI,Eindhoven,"Logistics cost analysis, supplier performance.",56000
+205,Data Analyst,WebAnalytics,Amsterdam,"Google Analytics 4, BigQuery, data studio.",52000
+206,Principal Data Scientist,AdvancedProjects,Amsterdam,"Lead complex, high-impact data science initiatives.",102000
+207,Data Engineer,DataSecurity,Amsterdam,"Build secure data pipelines, encryption, access controls.",71000
+208,Data Scientist,ClinicalData,Leiden,"Statistical analysis of clinical trial results.",70000
+209,Database Developer,PerformanceTuning,The Hague,"Specialize in database query optimization.",62000
+210,Data Analyst,SubscriptionBiz,Amsterdam,"Analyze churn, retention, subscription growth.",54000
+211,Data Scientist,SearchAndDiscovery,Amsterdam,"Improve content discovery and search features.",73000
+212,Senior Data Engineer,PlatformReliability,Amsterdam,"Ensure SLA for data platform, on-call rotation.",83000
+213,Product Data Scientist,MobileApp,Utrecht,"Analyze in-app behavior, push notification effectiveness.",69000
+214,BI Developer,FinancialPlanning,The Hague,"Budget vs actual dashboards, financial models.",59000
+215,Data Analyst,FieldOperations,Amsterdam,"Data from field technicians, job completion times.",49000
+216,Director of BI,ReportingHub,Amsterdam,"Oversee all business intelligence and reporting.",95000
+217,Data Engineer,IoTPlatform,Eindhoven,"Manage data from millions of connected devices.",68000
+218,Data Analyst,PricingAnalytics,Rotterdam,"Develop and test pricing strategies.",55000
+219,Data Governance Lead,EnterpriseWide,The Hague,"Lead the data governance council and initiatives.",77000
+220,Junior ML Engineer,ModelServing,Utrecht,"Focus on deploying and monitoring ML models.",53000
+221,Data Scientist,SentimentAnalysis,Amsterdam,"Social media monitoring, brand sentiment.",71000
+222,Data Engineer,LegacyModernization,Rotterdam,"Migrate old ETL processes to modern frameworks.",66000
+223,Computer Vision Engineer,MedicalImaging,Amsterdam,"Analyze MRI/X-ray images for diagnostics.",79000
+224,BI Analyst,RetailPerformance,Amsterdam,"Same-store sales analysis, regional performance.",55000
+225,Data Analyst,Sustainability,The Hague,"ESG (Environmental, Social, Governance) reporting.",50000
+226,VP of Engineering,DataPlatform,Amsterdam,"Lead all data engineering and platform teams.",125000
+227,Data Engineer,DataScienceSupport,Amsterdam,"Build tools and infrastructure for data science team.",70000
+228,Data Scientist,PredictiveMaintenance,Eindhoven,"Predict equipment failure from sensor data.",72000
+229,Data Modeler,SemanticLayer,The Hague,"Design semantic layer for business user queries.",61000
+230,Data Analyst,CommunityManagement,Amsterdam,"Engagement metrics, community growth.",47000
+231,Data Scientist,UserAcquisition,Amsterdam,"LTV modeling, CAC analysis for marketing.",70000
+232,Analytics Engineer,SnowflakeExpert,Rotterdam,"Specialize in Snowflake development and optimization.",67000
+233,NLP Engineer,DocumentProcessing,Utrecht,"Automate document classification and extraction.",74000
+234,BI Developer,OperationalIntelligence,Amsterdam,"Real-time ops dashboards, alerting.",58000
+235,Data Analyst,TrainingEffectiveness,The Hague,"Measure impact of employee training programs.",48000
+236,Head of Data Analytics,BusinessUnits,Amsterdam,"Lead embedded analytics teams across the company.",100000
+237,Data Engineer,CostOptimization,Amsterdam,"Monitor and reduce cloud data platform costs.",65000
+238,Data Analyst,EconomicResearch,Rotterdam,"Macro-economic data analysis, forecasting.",52000
+239,Data Steward,DataQuality,The Hague,"Define and monitor data quality rules and KPIs.",55000
+240,Junior Data Scientist,TuningModels,Utrecht,"Hyperparameter tuning, model evaluation.",52000
+241,Data Scientist,AnomalyDetection,Amsterdam,"Detect anomalies in financial transactions.",74000
+242,Data Engineer,DataContracts,Rotterdam,"Implement schema management, data contracts.",68000
+243,ML Engineer,AudioProcessing,Amsterdam,"Develop models for audio classification and enhancement.",76000
+244,BI Analyst,SalesCommission,Amsterdam,"Calculate and report on sales commissions.",54000
+245,Data Analyst,PolicyEvaluation,The Hague,"Evaluate the effectiveness of government policies.",49000
+246,Principal Data Engineer,TechFellow,Amsterdam,"Highest technical individual contributor role.",110000
+247,Data Engineer,DisasterRecovery,Amsterdam,"Design and test data backup and recovery plans.",69000
+248,Data Scientist,Bioinformatics,Leiden,"Analyze genomic and proteomic data.",71000
+249,Data Warehouse Analyst,ReportingTeam,Eindhoven,"Support business users with warehouse queries.",50000
+250,Data Analyst,CompetitiveIntelligence,Amsterdam,"Track competitor activity and market share.",53000
+251,Data Scientist,AlgorithmicFairness,Amsterdam,"Audit and mitigate bias in ML models.",72000
+252,Senior Data Engineer,StreamingPlatform,Amsterdam,"Lead development of real-time streaming platform.",86000
+253,Product Analyst,UserExperience,Utrecht,"A/B testing UI/UX changes, usability metrics.",60000
+254,BI Developer,HR Analytics,The Hague,"Workforce planning, diversity and inclusion reports.",56000
+255,Data Analyst,MaintenanceSchedule,Amsterdam,"Plan preventive maintenance based on data.",51000
+256,Director of Data Governance,Compliance,Amsterdam,"Oversee enterprise data governance program.",98000
+257,Data Engineer,DataArchiving,Amsterdam,"Design systems for data archiving and retrieval.",63000
+258,Data Analyst,SalesTerritories,Rotterdam,"Optimize sales territory assignments.",52000
+259,Data Catalog Analyst,MetadataCollection,The Hague,"Collect and maintain technical/business metadata.",57000
+260,Junior Data Engineer,SQLFocus,Utrecht,"Write and optimize complex SQL queries.",46000
+261,Data Scientist,NetworkOptimization,Amsterdam,"Optimize logistics or communication networks.",73000
+262,Data Engineer,DataReplication,Rotterdam,"Manage database replication and CDC processes.",67000
+263,AI Engineer,GenerativeAI,Amsterdam,"Work with GPT, diffusion models, generative AI.",82000
+264,BI Analyst,FinancialControl,Amsterdam,"Internal financial controls and audit support.",57000
+265,Data Analyst,EventImpact,The Hague,"Measure the impact of events and conferences.",46000
+266,Chief Data Scientist,ResearchCenter,Amsterdam,"Lead the research direction of the data science team.",118000
+267,Data Engineer,Observability,Amsterdam,"Implement logging and monitoring for data pipelines.",71000
+268,Data Scientist,Chemoinformatics,Amsterdam,"Computational chemistry, molecular data.",69000
+269,Data Modeler,NoSQLSystems,The Hague,"Design data models for MongoDB/Cassandra.",62000
+270,Data Analyst,SocialMediaMetrics,Amsterdam,"Report on social media performance and engagement.",50000
+271,Data Scientist,DynamicPricing,Amsterdam,"Real-time pricing algorithms for e-commerce.",75000
+272,Analytics Engineer,DataLiteracy,Rotterdam,"Train business users on data tools and self-serve.",60000
+273,NLP Engineer,ChatbotDevelopment,Utrecht,"Build and improve conversational AI chatbots.",73000
+274,BI Developer,ProjectManagement,Amsterdam,"Dashboard for project timelines and budgets.",55000
+275,Data Analyst,ResourceAllocation,The Hague,"Optimize staffing and resource allocation.",51000
+276,Head of Data Products,ProductOrg,Amsterdam,"Manage portfolio of data-as-a-product offerings.",104000
+277,Data Engineer,GreenDataCenter,Eindhoven,"Optimize data processing for energy efficiency.",64000
+278,Data Analyst,CreditAnalysis,Rotterdam,"Analyze credit applications and default rates.",54000
+279,Data Governance Analyst,PrivacyByDesign,The Hague,"Incorporate privacy principles into new projects.",59000
+280,Junior Data Analyst,DataEntryReview,Utrecht,"Audit and clean data from entry processes.",38000
+281,Data Scientist,CustomerSegmentation,Amsterdam,"Unsupervised learning for customer segments.",70000
+282,Data Engineer,DataLineageTool,Rotterdam,"Automate data lineage discovery and tracking.",69000
+283,Computer Vision Engineer,QualityInspection,Eindhoven,"Automated visual inspection in manufacturing.",75000
+284,BI Analyst,InventoryManagement,Amsterdam,"Stock levels, turnover rates, forecasting.",56000
+285,Data Analyst,PublicOpinion,The Hague,"Polling data analysis, election forecasting.",47000
+286,VP of AI,ArtificialIntelligence,Amsterdam,"Lead all AI/ML strategy and execution.",128000
+287,Data Engineer,DataSciencePipelines,Amsterdam,"Build feature stores and model training pipelines.",72000
+288,Data Scientist,RenewableEnergy,Amsterdam,"Forecast energy production from wind/solar.",68000
+289,Data Modeler,GraphDatabase,Utrecht,"Design graph schemas for knowledge graphs.",64000
+290,Data Analyst,LoanPortfolio,Amsterdam,"Analyze performance of loan portfolio.",53000
+291,Data Scientist,ContentModeration,Amsterdam,"AI models for automated content moderation.",71000
+292,Senior Data Engineer,DataGovernanceInfra,Amsterdam,"Build infrastructure for data quality/governance.",81000
+293,Product Data Analyst,Monetization,Utrecht,"Analyze pricing, packages, and revenue streams.",61000
+294,BI Developer,ComplianceReporting,The Hague,"Build reports for regulatory compliance (e.g., Basel).",62000
+295,Data Analyst,FacilityEnergy,Amsterdam,"Monitor and reduce building energy usage.",48000
+296,Director of Data Engineering,CloudTransformation,Amsterdam,"Lead migration of data systems to cloud.",108000
+297,Data Engineer,HighFrequencyData,Rotterdam,"Process market data at high frequencies.",77000
+298,Data Analyst,DemographicResearch,The Hague,"Population demographics, migration trends.",49000
+299,Data Steward,ReferenceData,Utrecht,"Manage currency, country, product codes.",54000
+300,Junior Data Scientist,DataCleaning,Amsterdam,"Focus on data preprocessing and feature engineering.",50000
+301,Data Scientist,SupplyChainRisk,Amsterdam,"Model risks and disruptions in supply chain.",72000
+302,Data Engineer,DataOrchestration,Rotterdam,"Orchestrate complex data workflows.",67000
+303,ML Engineer,ReinforcementLearning,Amsterdam,"Develop RL models for simulation/control.",79000
+304,BI Analyst,CustomerJourney,Amsterdam,"Map and analyze the customer journey across touchpoints.",58000
+305,Data Analyst,CharityFoundation,The Hague,"Donation patterns, fundraising effectiveness.",44000
+306,Principal ML Engineer,MLInfrastructure,Amsterdam,"Architect the core ML serving infrastructure.",103000
+307,Data Engineer,DataValidation,Amsterdam,"Build frameworks for data validation and testing.",68000
+308,Data Scientist,Psychometrics,Amsterdam,"Item response theory, educational testing.",67000
+309,Data Modeler,DataModelRepository,The Hague,"Manage a library of approved data models.",61000
+310,Data Analyst,WebPerformance,Amsterdam,"Website loading times, performance metrics.",51000
+311,Data Scientist,NetworkAnalysis,Amsterdam,"Social network analysis, graph theory.",73000
+312,Analytics Engineer,DataDocumentation,Rotterdam,"Automate data documentation generation.",65000
+313,NLP Engineer,SentimentAnalysis,Utrecht,"Fine-tune models for domain-specific sentiment.",74000
+314,BI Developer,KPIMetrics,Amsterdam,"Define and track company-wide KPIs.",59000
+315,Data Analyst,AdvertiserAnalytics,The Hague,"Provide insights to advertising partners.",52000
+316,Head of Data Operations,DataOps,Amsterdam,"Ensure smooth running of daily data operations.",97000
+317,Data Engineer,DataRetention,Amsterdam,"Implement data retention and deletion policies.",64000
+318,Data Analyst,MarketEntry,Rotterdam,"Research and analysis for new market entry.",56000
+319,Data Governance Manager,RiskManagement,The Hague,"Data-related risk assessment and mitigation.",76000
+320,Junior Data Engineer,PythonScripts,Utrecht,"Write helper scripts for data automation.",44000
+321,Data Scientist,TrendForecasting,Amsterdam,"Identify and forecast market trends.",74000
+322,Data Engineer,DataSourcing,Rotterdam,"Acquire and integrate external data sources.",66000
+323,Computer Vision Engineer,AutonomousDriving,Amsterdam,"Perception systems for self-driving cars.",85000
+324,BI Analyst,Productivity,Amsterdam,"Employee productivity analysis.",54000
+325,Data Analyst,CulturalSector,The Hague,"Museum attendance, cultural funding impact.",43000
+326,Chief Data Architect,TechnologyStrategy,Amsterdam,"Define future-state data architecture.",115000
+327,Data Engineer,DataScienceInfra,Amsterdam,"Manage Git, CI/CD, and environments for DS.",70000
+328,Data Scientist,GeospatialAnalysis,Amsterdam,"Map data, spatial analysis, GIS experience.",71000
+329,Data Modeler,CanonicalModels,Utrecht,"Develop canonical data models for interoperability.",63000
+330,Data Analyst,VendorManagement,Amsterdam,"Supplier performance, contract analysis.",50000
+331,Data Scientist,AIOps,Amsterdam,"AI for IT operations, predict system failures.",73000
+332,Senior Data Engineer,DataSecurityCompliance,Amsterdam,"Ensure data pipelines meet security standards.",82000
+333,Product Data Scientist,SearchEngagement,Utrecht,"Understand user search behavior and intent.",70000
+334,BI Developer,SalesOperationsBI,The Hague,"Commission calculations, quota tracking.",57000
+335,Data Analyst,WarehouseOperations,Eindhoven,"Picking, packing, shipping efficiency.",49000
+336,Director of Data Science,AppliedResearch,Amsterdam,"Bridge research and business application.",102000
+337,Data Engineer,DataArchitectureReview,Amsterdam,"Review and approve data architecture designs.",73000
+338,Data Analyst,EconomicDevelopment,Rotterdam,"Analyze regional economic growth data.",51000
+339,Data Steward,DataOwnership,The Hague,"Clarify and assign data ownership across business units.",56000
+340,Junior Data Analyst,ReportDistribution,Utrecht,"Schedule and distribute automated reports.",39000
+341,Data Scientist,MusicRecommendation,Amsterdam,"Algorithmic music discovery and playlists.",72000
+342,Data Engineer,DataCostManagement,Rotterdam,"Track and allocate data platform costs.",62000
+343,ML Engineer,ModelCompression,Amsterdam,"Optimize models for low-latency serving.",75000
+344,BI Analyst,ChannelPerformance,Amsterdam,"Sales performance by channel (online, retail).",55000
+345,Data Analyst,CommunitySafety,The Hague,"Crime data analysis, police deployment.",48000
+346,VP of Data Platform,Engineering,Amsterdam,"Own the technical vision for the data platform.",122000
+347,Data Engineer,DataScienceTools,Amsterdam,"Support JupyterHub, MLflow, other DS tools.",69000
+348,Data Scientist,MaterialFailure,Amsterdam,"Predict material failure in engineering.",71000
+349,Data Modeler,APIDesign,Utrecht,"Design data structures for internal/external APIs.",60000
+350,Data Analyst,BrandTracking,Amsterdam,"Track brand awareness and perception over time.",52000
+351,Data Scientist,CustomerSupportAI,Amsterdam,"Automate ticket routing and response suggestions.",70000
+352,Analytics Engineer,DataQualityFramework,Rotterdam,"Develop framework for data quality scores.",66000
+353,NLP Engineer,MachineTranslation,Utrecht,"Develop and improve machine translation systems.",77000
+354,BI Developer,FinancialDashboard,Amsterdam,"P&L, balance sheet, cash flow dashboards.",60000
+355,Data Analyst,EventAttendance,The Hague,"Analyze conference and event attendance data.",45000
+356,Head of Data Governance and Privacy,Legal,Amsterdam,"Combine data governance and privacy leadership.",105000
+357,Data Engineer,BackupAndRecovery,Amsterdam,"Design robust backup strategies for data lakes.",67000
+358,Data Analyst,ProductPricing,Rotterdam,"Analyze price sensitivity and optimal price points.",55000
+359,Data Governance Analyst,DataClassification,The Hague,"Classify data based on sensitivity level.",57000
+360,Junior Data Scientist,ModelMonitoring,Utrecht,"Monitor model performance and drift.",51000
+361,Data Scientist,PredictiveAnalytics,Amsterdam,"General predictive modeling for business metrics.",71000
+362,Data Engineer,DataAuditTrail,Rotterdam,"Implement immutable audit trails for data changes.",65000
+363,AI Engineer,SimulationAI,Amsterdam,"AI agents for simulation and training.",78000
+364,BI Analyst,MarketingCampaign,Amsterdam,"Measure ROI of marketing campaigns.",56000
+365,Data Analyst,AcademicPerformance,The Hague,"Analyze student performance and outcomes.",46000
+366,Principal Data Scientist,AlgorithmDevelopment,Amsterdam,"Develop proprietary algorithms for competitive advantage.",101000
+367,Data Engineer,DataVersioning,Amsterdam,"Implement data versioning and reproducibility.",70000
+368,Data Scientist,PublicTransport,Amsterdam,"Optimize public transport schedules and routes.",68000
+369,Data Modeler,LogicalModel,Utrecht,"Focus on creating detailed logical data models.",59000
+370,Data Analyst,SubscriptionMetrics,Amsterdam,"MRR, ARPU, churn rate analysis.",54000
+371,Data Scientist,ImageGeneration,Amsterdam,"Work with GANs and diffusion models for image generation.",80000
+372,Senior Data Engineer,DataLakeOptimization,Amsterdam,"Performance tuning of data lake queries.",81000
+373,Product Data Analyst,FeatureUsage,Utrecht,"Analyze which product features are used most.",61000
+374,BI Developer,HR Dashboard,The Hague,"Turnover, tenure, promotion dashboards.",55000
+375,Data Analyst,EnergyUsage,Amsterdam,"Smart meter data analysis for consumers.",49000
+376,Director of Analytics,BusinessIntelligence,Amsterdam,"Lead the centralized analytics team.",99000
+377,Data Engineer,StreamingAnalytics,Eindhoven,"Real-time analytics on data streams.",69000
+378,Data Analyst,CompetitiveBenchmarking,Rotterdam,"Benchmark company performance against competitors.",53000
+379,Data Steward,DataGlossary,The Hague,"Manage the business glossary and data definitions.",55000
+380,Junior Data Analyst,DataValidationChecks,Utrecht,"Perform manual data quality checks.",37000
+381,Data Scientist,AnomalyDetectionTS,Amsterdam,"Time-series anomaly detection for monitoring.",73000
+382,Data Engineer,CDCImplementation,Rotterdam,"Implement Change Data Capture for databases.",68000
+383,Computer Vision Engineer,ObjectTracking,Amsterdam,"Real-time object tracking and recognition.",76000
+384,BI Analyst,SalesPerformance,Amsterdam,"Quarterly sales performance against targets.",57000
+385,Data Analyst,ArtsFunding,The Hague,"Impact analysis of arts and culture funding.",44000
+386,Chief AI Officer,ExecutiveTeam,Amsterdam,"Executive responsible for AI strategy and ethics.",132000
+387,Data Engineer,DataScienceWorkflows,Amsterdam,"Orchestrate end-to-end ML workflows (Kubeflow).",72000
+388,Data Scientist,AgriculturalYield,Wageningen,"Predict crop yields using satellite and weather data.",65000
+389,Data Modeler,PhysicalDesign,Utrecht,"Database-specific physical data model design.",61000
+390,Data Analyst,MarketShare,Amsterdam,"Calculate company market share in various segments.",52000
+391,Data Scientist,CustomerRetention,Amsterdam,"Develop strategies to improve customer retention.",71000
+392,Analytics Engineer,TestingFramework,Rotterdam,"Build testing framework for data models.",67000
+393,NLP Engineer,TextGeneration,Amsterdam,"Develop models for automated text summarization/generation.",76000
+394,BI Developer,OperationsDashboard,Amsterdam,"Real-time dashboard for operations center.",58000
+395,Data Analyst,TrafficPatterns,The Hague,"Analyze road traffic data to reduce congestion.",50000
+396,Head of Data,ScaleUp,Amsterdam,"First data hire, build the data function from scratch.",92000
+397,Data Engineer,DataArchival,Amsterdam,"Move cold data to cheap storage (e.g., Glacier).",63000
+398,Data Analyst,CreditRisk,Rotterdam,"Assess the creditworthiness of business clients.",56000
+399,Data Governance Analyst,AccessControls,The Hague,"Manage role-based access control for data.",58000
+400,Junior Data Engineer,DataBackups,Utrecht,"Manage routine data backup procedures.",42000
+401,Data Scientist,DemandForecasting,Amsterdam,"Forecast product demand for inventory planning.",70000
+402,Data Engineer,DataLineageAutomation,Rotterdam,"Automate the extraction of data lineage.",69000
+403,ML Engineer,ProductionSystems,Amsterdam,"Maintain and update models in production.",74000
+404,BI Analyst,CustomerSatisfaction,Amsterdam,"NPS, CSAT, customer feedback analysis.",55000
+405,Data Analyst,PolicyAnalysis,The Hague,"Data-driven analysis for policy development.",48000
+406,Principal Data Engineer,PerformanceOptimization,Amsterdam,"Solve the most complex performance issues.",104000
+407,Data Engineer,DataEncryption,Amsterdam,"Implement encryption at rest and in transit.",70000
+408,Data Scientist,Neuroinformatics,Amsterdam,"Analyze brain imaging data (fMRI, EEG).",75000
+409,Data Modeler,DimensionalModel,Utrecht,"Design star/snowflake schemas for analytics.",60000
+410,Data Analyst,SocialImpact,Amsterdam,"Measure social impact of corporate initiatives.",49000
+411,Data Scientist,SearchRelevance,Amsterdam,"Tune search engine ranking algorithms.",75000
+412,Senior Data Engineer,DataObservability,Amsterdam,"Implement comprehensive data observability.",83000
+413,Product Data Analyst,UserOnboarding,Utrecht,"Analyze new user onboarding funnel and drop-off.",59000
+414,BI Developer,BudgetTracking,The Hague,"Track department budgets and spending.",56000
+415,Data Analyst,EquipmentUtilization,Amsterdam,"Analyze usage rates of company equipment.",50000
+416,Director of Machine Learning,MLStrategy,Amsterdam,"Oversee the strategy for all ML initiatives.",110000
+417,Data Engineer,DataScienceEnvironments,Amsterdam,"Manage staging and production DS environments.",71000
+418,Data Analyst,RealEstateValuation,Rotterdam,"Automated property valuation models.",54000
+419,Data Steward,DataStandards,The Hague,"Develop and enforce data naming standards.",54000
+420,Junior Data Scientist,ABTesting,Utrecht,"Design and analyze A/B tests.",50000
+421,Data Scientist,FraudPatterns,Amsterdam,"Identify new and emerging fraud patterns.",74000
+422,Data Engineer,SchemaEvolution,Rotterdam,"Manage schema changes in evolving data pipelines.",66000
+423,AI Engineer,OptimizationAI,Amsterdam,"AI for solving complex optimization problems.",77000
+424,BI Analyst,ProductPortfolio,Amsterdam,"Performance analysis of product portfolio.",57000
+425,Data Analyst,HealthcareAccess,The Hague,"Analyze access to healthcare services.",47000
+426,VP of Data Science,Innovation,Amsterdam,"Lead advanced and innovative data science projects.",120000
+427,Data Engineer,DataSciencePipeline,Amsterdam,"Build reusable pipelines for feature engineering.",72000
+428,Data Scientist,ClimateModeling,Amsterdam,"Contribute to climate change prediction models.",67000
+429,Data Modeler,UniversalModel,Utrecht,"Attempt to create a unified enterprise data model.",64000
+430,Data Analyst,OnlineReviews,Amsterdam,"Sentiment and trend analysis of customer reviews.",51000
+431,Data Scientist,UserBehavior,Amsterdam,"Model in-app user behavior and journeys.",71000
+432,Analytics Engineer,DataTransformation,Rotterdam,"Develop standard data transformation libraries.",65000
+433,NLP Engineer,NamedEntityRecognition,Utrecht,"Develop models to extract entities from text.",73000
+434,BI Developer,ExecutiveReporting,Amsterdam,"Prepare monthly reports for the board.",61000
+435,Data Analyst,VolunteerManagement,The Hague,"Coordinate and analyze volunteer data.",42000
+436,Head of Data Architecture,Blueprint,Amsterdam,"Design and maintain the enterprise data blueprint.",100000
+437,Data Engineer,DisparateSystems,Amsterdam,"Integrate data from many different source systems.",68000
+438,Data Analyst,CommodityPrices,Rotterdam,"Analyze trends in commodity markets.",55000
+439,Data Governance Analyst,DataRisk,The Hague,"Identify and assess data-related risks.",59000
+440,Junior Data Analyst,DataAudit,Utrecht,"Assist with internal data audits and checks.",38000
+441,Data Scientist,SupplyChainResilience,Amsterdam,"Model supply chain vulnerabilities.",72000
+442,Data Engineer,RealTimeETL,Rotterdam,"Develop real-time ETL processes.",70000
+443,Computer Vision Engineer,Biometrics,Amsterdam,"Facial recognition, fingerprint analysis.",78000
+444,BI Analyst,SalesForecast,Amsterdam,"Weekly and monthly sales forecasting.",56000
+445,Data Analyst,LibraryServices,The Hague,"Usage of digital and physical library resources.",43000
+446,Chief Data Officer,NewDivision,Amsterdam,"Establish the data function for a new business unit.",125000
+447,Data Engineer,DataScienceIntegration,Amsterdam,"Integrate ML model outputs into business systems.",69000
+448,Data Scientist,EducationalData,Amsterdam,"Learning analytics, student success prediction.",66000
+449,Data Modeler,IndustryModel,Utrecht,"Adapt industry-standard data models (e.g., ACORD).",62000
+450,Data Analyst,MemberEngagement,Amsterdam,"Engagement metrics for membership organizations.",50000
+451,Data Scientist,AdCreativeAnalysis,Amsterdam,"Predict performance of advertising creatives.",73000
+452,Senior Data Engineer,LegacyIntegration,Amsterdam,"Integrate data from mainframe legacy systems.",80000
+453,Product Data Analyst,SubscriptionGrowth,Utrecht,"Analyze drivers of subscription growth.",60000
+454,BI Developer,HR Compliance,The Hague,"Reporting for labor law and compliance.",57000
+455,Data Analyst,FacilityMaintenance,Amsterdam,"Schedule maintenance based on usage data.",49000
+456,Director of Data Engineering,PlatformScale,Amsterdam,"Scale the data platform to exabyte scale.",112000
+457,Data Engineer,DataScienceDiscovery,Amsterdam,"Help data scientists discover and access data.",67000
+458,Data Analyst,InsuranceClaims,Rotterdam,"Analyze patterns in insurance claims data.",54000
+459,Data Steward,ThirdPartyData,The Hague,"Manage the acquisition and use of third-party data.",56000
+460,Junior Data Engineer,APIIntegration,Utrecht,"Build connectors to pull data from APIs.",45000
+461,Data Scientist,TimeSeriesForecasting,Amsterdam,"Specialist in ARIMA, Prophet, other TS models.",73000
+462,Data Engineer,DataGovernanceAutomation,Rotterdam,"Automate data governance policy enforcement.",71000
+463,ML Engineer,ModelInterpretability,Amsterdam,"Develop tools to explain model predictions.",75000
+464,BI Analyst,CustomerDemographics,Amsterdam,"Analyze customer age, income, location etc.",55000
+465,Data Analyst,UrbanPlanning,The Hague,"Data for city planning and infrastructure projects.,48000
+466,Principal Data Scientist,CrossFunctional,Amsterdam,"Lead projects that span multiple business units.,100000
+467,Data Engineer,DataCostTracking,Amsterdam,"Implement showback/chargeback for data usage.,68000
+468,Data Scientist,AstronomyData,Amsterdam,"Analyze large-scale astronomical datasets.,70000
+469,Data Modeler,ConceptualModel,Utrecht,"Create high-level conceptual data models.,58000
+470,Data Analyst,InfluencerMarketing,Amsterdam,"ROI analysis of influencer partnerships.,52000
+471,Data Scientist,ChatbotTraining,Amsterdam,"Improve NLP models for customer service chatbots.,71000
+472,Analytics Engineer,DataLineageVisualization,Rotterdam,"Build tools to visualize data lineage.,66000
+473,NLP Engineer,SpeechToText,Utrecht,"Develop and improve speech recognition models.,76000
+474,BI Developer,ProjectDashboard,Amsterdam,"Track project progress and resource allocation.,59000
+475,Data Analyst,WildlifeConservation,The Hague,"Analyze data on endangered species populations.,45000
+476,Head of Data Strategy,CorporateStrategy,Amsterdam,"Align data initiatives with corporate strategy.,98000
+477,Data Engineer,GreenIT,Amsterdam,"Optimize data center energy consumption.,64000
+478,Data Analyst,ConsumerBehavior,Rotterdam,"Analyze purchasing patterns and preferences.,55000
+479,Data Governance Analyst,AuditSupport,The Hague,"Prepare data for internal and external audits.,60000
+480,Junior Data Scientist,DataAugmentation,Utrecht,"Techniques to augment training data.,51000
+481,Data Scientist,NetworkSecurity,Amsterdam,"ML for intrusion detection and threat analysis.,75000
+482,Data Engineer,DataReconciliation,Rotterdam,"Reconcile data between source and target systems.,67000
+483,AI Engineer,CreativeAI,Amsterdam,"Generative AI for creative applications (art & design).",81000
+484,BI Analyst,ServiceQuality,Amsterdam,"Monitor and report on service level agreements (SLAs).,56000
+485,Data Analyst,EconomicInequality,The Hague,"Research and analysis on income inequality.,47000
+486,VP of Data,GlobalExpansion,Amsterdam,"Lead data strategy for international expansion.,126000
+487,Data Engineer,DataSciencePlatformIntegration,Amsterdam,"Integrate various DS tools into a cohesive platform.,72000
+488,Data Scientist,SportsPerformance,Amsterdam,"Data analysis for athlete performance optimization.,69000
+489,Data Modeler,XMLSchemas,Utrecht,"Design XML schemas for data interchange.,59000
+490,Data Analyst,DigitalAdoption,Amsterdam,"Measure adoption of digital tools and platforms.,51000
+491,Data Scientist,CustomerSupportOptimization,Amsterdam,"Route tickets and optimize support agent workload.,70000
+492,Senior Data Engineer,DataLakeSecurity,Amsterdam,"Implement security controls for the data lake.,79000
+493,Product Data Analyst,FeatureAdoption,Utrecht,"Analyze how users adopt new product features.,61000
+494,BI Developer,RegulatoryChange,The Hague,"Dashboards to track impact of regulatory changes.,63000
+495,Data Analyst,WasteManagement,Amsterdam,"Optimize waste collection routes and recycling.,48000
+496,Director of AI Products,ProductManagement,Amsterdam,"Manage the portfolio of AI-powered products.,107000
+497,Data Engineer,DataScienceOnboarding,Amsterdam,"Onboard new data scientists to the platform.,65000
+498,Data Analyst,PensionFunds,Rotterdam,"Analysis of pension fund investments and performance.,57000
+499,Data Steward,DataLifecycle,The Hague,"Manage data from creation to archival.,57000
+500,Junior Data Analyst,DataQualityMonitoring,Utrecht,"Monitor dashboards for data quality issues.,39000
+501,AI Ethicist,ResponsibleAI,Amsterdam,"Develop frameworks for fair, unbiased, and ethical AI.",68000
+502,Data Engineer,QuantumPrep,Delft,"Prepare data for quantum computing algorithms. Knowledge of quantum basics.",71000
+503,Geospatial Data Scientist,MapGenius,Amsterdam,"Spatial analysis, remote sensing, GeoPandas, PostGIS.",74000
+504,BI Analyst,TravelTrends,Amsterdam,"Analyze travel booking patterns and destination popularity.",54000
+505,Data Analyst,EventSafety,The Hague,"Crowd management analysis for large events.",49000
+506,Head of Data,GreenEnergyCo,Amsterdam,"Lead data for sustainable energy initiatives.",95000
+507,Data Engineer,SensorFusion,Eindhoven,"Fuse data from multiple sensor types (LIDAR, radar, camera).",73000
+508,Data Analyst,AcademicPublishing,Leiden,"Analyze research impact and publication metrics.",46000
+509,Data Steward,ClinicalDataMgmt,The Hague,"Manage and govern clinical research data.",60000
+510,Junior ML Engineer,EdgeAI,Utrecht,"Deploy lightweight models to mobile and edge devices.",52000
+511,Data Scientist,PredictiveLogistics,Amsterdam,"Predict shipping delays and optimize global logistics.",72000
+512,Data Engineer,RealTimeFraud,Rotterdam,"Build low-latency pipelines for real-time fraud detection.",75000
+513,Computer Vision Engineer,SurveillanceSys,Amsterdam,"Develop algorithms for security and surveillance applications.",77000
+514,BI Analyst,WealthManagement,Amsterdam,"Portfolio performance reporting for high-net-worth clients.",61000
+515,Data Analyst,CulturalHeritage,The Hague,"Digitization and analysis of historical archives.",44000
+516,VP of Data Engineering,FinTechUnicorn,Amsterdam,"Scale data engineering for a high-growth fintech.",124000
+517,Data Engineer,DataScienceAsAService,Amsterdam,"Build platform for external client data science projects.",70000
+518,Data Scientist,PharmaR&D,Leiden,"Drug discovery data analysis, bioinformatics.",75000
+519,Data Modeler,DataFabric,Utrecht,"Design for a unified data fabric architecture.",66000
+520,Data Analyst,InfluencerImpact,Amsterdam,"Measure ROI and reach of influencer campaigns.",53000
+521,Data Scientist,UserRetention,Amsterdam,"Develop strategies to improve user retention and engagement.",71000
+522,Analytics Engineer,MetadataDriven,Rotterdam,"Build metadata-driven data transformation pipelines.",68000
+523,NLP Engineer,LegalTechDoc,Utrecht,"Contract analysis, clause extraction, legal document summarization.",78000
+524,BI Developer,Customer360,Amsterdam,"Build a unified view of the customer across touchpoints.",62000
+525,Data Analyst,AirQuality,The Hague,"Analyze sensor data to monitor and predict pollution levels.",50000
+526,Director of Data Science,ConsumerInsights,Amsterdam,"Lead data science for marketing and consumer behavior.",101000
+527,Data Engineer,DataCleanRoom,Amsterdam,"Implement data clean rooms for privacy-safe collaboration.",72000
+528,Data Analyst,FashionTrends,Amsterdam,"Analyze social media and sales data for fashion trends.",51000
+529,Data Governance Analyst,DataEthics,The Hague,"Develop guidelines for ethical data use.",59000
+530,Junior Data Scientist,CausalInference,Utrecht,"Apply causal inference methods to business problems.",54000
+531,Data Scientist,NetworkTraffic,Amsterdam,"Analyze and model network congestion and performance.",73000
+532,Data Engineer,BlockchainETL,Rotterdam,"Extract and transform data from blockchain ledgers.",76000
+533,AI Engineer,RoboticProcessAuto,Amsterdam,"Develop AI for automating repetitive tasks.",77000
+534,BI Analyst,SubscriptionChurn,Amsterdam,"Analyze drivers of subscription churn.",57000
+535,Data Analyst,UrbanMobility,The Hague,"Analyze data from bikes, scooters, and public transport.",51000
+536,Head of BI,RetailChainNL,Amsterdam,"Lead all business intelligence for a national retailer.",92000
+537,Data Engineer,IoTScale,Eindhoven,"Handle data at scale from millions of IoT devices.",74000
+538,Data Analyst,CustomerFeedback,Rotterdam,"Sentiment analysis on customer support tickets and reviews.",52000
+539,Data Steward,MasterData,The Hague,"Govern customer master data (MDM).",58000
+540,Junior Data Engineer,CloudETL,Utrecht,"Build ETL pipelines using cloud-native services.",47000
+541,Data Scientist,CreditScoring,Amsterdam,"Develop next-generation ML-based credit scoring models.",74000
+542,Data Engineer,DataArchivalSys,Rotterdam,"Build systems for compliant data archival and retrieval.",65000
+543,ML Engineer,AudioAI,Amsterdam,"Develop models for sound classification and event detection.",75000
+544,BI Analyst,SupplyChainVisibility,Amsterdam,"End-to-end visibility dashboards for supply chain.",60000
+545,Data Analyst,NoisePollution,The Hague,"Monitor and analyze urban noise pollution data.",48000
+546,Principal Data Engineer,StreamingData,Amsterdam,"Architect the future of real-time data processing.",105000
+547,Data Engineer,DataScienceGovernance,Amsterdam,"Implement governance tools within data science workflows.",69000
+548,Data Scientist,MaterialScienceAI,Arnhem,"AI for discovery of new materials and compounds.",72000
+549,Data Modeler,NoSQLPatterns,The Hague,"Design optimal patterns for document and key-value stores.",63000
+550,Data Analyst,BrandSentiment,Amsterdam,"Track brand sentiment across news and social media.",54000
+551,Data Scientist,DynamicPricing2,Amsterdam,"Real-time pricing for ride-sharing or delivery services.",76000
+552,Senior Data Engineer,DataMesh,Rotterdam,"Implement data mesh principles across business domains.",85000
+553,Product Data Analyst,UserMonetization,Utrecht,"Analyze revenue per user and monetization strategies.",63000
+554,BI Developer,SalesCompensation,The Hague,"Automate and report on complex sales compensation plans.",64000
+555,Data Analyst,WaterManagement,Amsterdam,"Analyze data for flood prevention and water resource management.",52000
+556,Director of Data Governance,FinancialGroup,Amsterdam,"Establish group-wide data governance standards.",99000
+557,Data Engineer,DataLineageTracking,Amsterdam,"Implement tools to track data lineage automatically.",71000
+558,Data Analyst,E-sportsAnalytics,Amsterdam,"Analyze player performance in competitive gaming.",50000
+559,Data Steward,ProductData,The Hague,"Govern product information and catalog data.",57000
+560,Junior Data Analyst,DataReconciliation,Utrecht,"Help reconcile data between different systems.",40000
+561,Data Scientist,FraudNetwork,Amsterdam,"Detect organized fraud rings using network analysis.",77000
+562,Data Engineer,CDCStreaming,Rotterdam,"Build streaming pipelines based on Change Data Capture.",70000
+563,Computer Vision Engineer,MedicalDiagnostics,Amsterdam,"Assist in medical image diagnosis via AI.",82000
+564,BI Analyst,ChannelSales,Amsterdam,"Analyze performance of indirect sales channels.",58000
+565,Data Analyst,SocialScience,The Hague,"Data analysis for sociological and political research.,47000
+566,VP of AI Research,AdvancedLabs,Amsterdam,"Lead a team of research scientists.,130000
+567,Data Engineer,DataScienceSandbox,Amsterdam,"Build and manage isolated sandbox environments for DS.,70000
+568,Data Scientist,AgriculturalSensors,Wageningen,"Analyze data from soil and crop sensors.,66000
+569,Data Modeler,GraphSchema,Utrecht,"Design schemas for graph databases like Neo4j.,65000
+570,Data Analyst,MemberRetention,Amsterdam,"Analyze churn and engagement for membership organizations.,53000
+571,Data Scientist,SearchPersonalization,Amsterdam,"Personalize search results based on user context.,75000
+572,Analytics Engineer,DataTesting,Rotterdam,"Develop comprehensive test suites for data pipelines.,67000
+573,NLP Engineer,ContentModerationAI,Utrecht,"Build AI models for automated content moderation.,76000
+574,BI Developer,FinancialConsolidation,Amsterdam,"Consolidated financial reporting for international entities.,65000
+575,Data Analyst,PublicTransportUsage,The Hague,"Analyze ridership data to optimize services.,50000
+576,Head of Data Analytics,MarketingGroup,Amsterdam,"Lead analytics for a global marketing team.,97000
+577,Data Engineer,DataCostOptimization,Amsterdam,"Identify and eliminate wasteful data spending.,68000
+578,Data Analyst,TalentAnalytics,Rotterdam,"Analyze recruiting funnel and talent acquisition metrics.,55000
+579,Data Governance Analyst,DataPrivacy,The Hague,"Focus on data privacy impact assessments.,61000
+580,Junior Data Scientist,FeatureStore,Utrecht,"Help maintain and populate the ML feature store.,53000
+581,Data Scientist,EnergyTrading,Amsterdam,"Develop models for energy trading and price forecasting.,88000
+582,Data Engineer,RealTimeAnalyticsPlatform,Rotterdam,"Build the platform for real-time analytics.,78000
+583,ML Engineer,AnomalyDetectionML,Amsterdam,"Develop ML models for IT system anomaly detection.,74000
+584,BI Analyst,CustomerSupportBI,Amsterdam,"Analyze support ticket volume, resolution times.",56000
+585,Data Analyst,HistoricalResearch,The Hague,"Analyze digitized historical records and texts.,45000
+586,Principal Data Architect,CloudNative,Amsterdam,"Design data architecture for a cloud-native world.,108000
+587,Data Engineer,DataRecovery,Amsterdam,"Specialize in disaster recovery of data systems.,67000
+588,Data Analyst,ConsumerGoods,Rotterdam,"Sales analysis for fast-moving consumer goods.,54000
+589,Data Steward,SupplierData,The Hague,"Manage and govern supplier master data.,56000
+590,Junior Data Engineer,DataMonitoring,Utrecht,"Write scripts to monitor data pipeline health.,45000
+591,Data Scientist,CustomerSegmentation2,Amsterdam,"Advanced segmentation using clustering algorithms.,71000
+592,Data Engineer,DataValidationFramework,Rotterdam,"Build a company-wide data validation framework.,69000
+593,AI Engineer,SimulationTraining,Amsterdam,"Create AI for training simulations.,79000
+594,BI Analyst,ProductLaunch,Amsterdam,"Track performance of new product launches.,59000
+595,Data Analyst,EconomicPolicy,The Hague,"Model the impact of economic policies.,52000
+596,Director of ML Engineering,PlatformBuild,Amsterdam,"Lead the build-out of the ML engineering platform.,111000
+597,Data Engineer,DataScienceCollaboration,Amsterdam,"Tools for collaboration between data scientists.,71000
+598,Data Scientist,GenomicAnalysis,Leiden,"Analyze large genomic datasets for research.,73000
+599,Data Modeler,DataVault,Utrecht,"Implement Data Vault 2.0 modeling.,66000
+600,Data Analyst,DigitalMarketingROI,Amsterdam,"Calculate ROI for online marketing campaigns.,55000
+601,Data Scientist,NetworkSecurityAI,Amsterdam,"AI for predicting and preventing cyber attacks.,78000
+602,Senior Data Engineer,DataQualityEngineering,Rotterdam,"Engineer systems for automated data quality.,82000
+603,Product Data Analyst,UserAcquisitionCost,Utrecht,"Analyze CAC and efficiency of marketing channels.,62000
+604,BI Developer,HR Planning,The Hague,"Workforce planning and predictive hiring needs.,60000
+605,Data Analyst,RecyclingRates,Amsterdam,"Analyze effectiveness of recycling programs.,49000
+606,Head of Data,HealthTechStartup,Amsterdam,"Build the data function from the ground up.,88000
+607,Data Engineer,DataStreamingInfra,Eindhoven,"Build the core infrastructure for data streaming.,73000
+608,Data Analyst,VentureCapital,Rotterdam,"Due diligence data analysis on potential investments.,60000
+609,Data Governance Analyst,DataRetentionPolicy,The Hague,"Implement and manage data retention policies.,58000
+610,Junior Data Analyst,ReportQuality,Utrecht,"Check and ensure the quality of automated reports.,39000
+611,Data Scientist,PredictiveMaintenance2,Amsterdam,"Predictive maintenance for industrial equipment.,74000
+612,Data Engineer,DataReplicationSync,Rotterdam,"Manage data replication across geographic regions.,71000
+613,Computer Vision Engineer,ARFilters,Amsterdam,"Develop computer vision for augmented reality filters.,75000
+614,BI Analyst,SalesPipeline,Amsterdam,"Analyze the sales pipeline and conversion rates.,57000
+615,Data Analyst,SocialServices,The Hague,"Analyze data to improve social service delivery.,46000
+616,VP of Data,CorporateInnovation,Amsterdam,"Drive data-driven innovation across the corporation.,119000
+617,Data Engineer,DataSciencePlatformOps,Amsterdam,"Operational support for the data science platform.,69000
+618,Data Scientist,CognitiveScience,Amsterdam,"Model human cognition and decision-making.,70000
+619,Data Modeler,CanonicalDataModel,Utrecht,"Develop a canonical model for data exchange.,64000
+620,Data Analyst,InAppPurchases,Amsterdam,"Analyze mobile app purchase behavior.,53000
+621,Data Scientist,AdvertiserValue,Amsterdam,"Measure the value delivered to advertisers.,72000
+622,Analytics Engineer,DataCatalogIntegration,Rotterdam,"Integrate data catalog with BI and DS tools.,67000
+623,NLP Engineer,MultilingualNLP,Utrecht,"Build NLP models that handle multiple languages.,77000
+624,BI Developer,ExecutiveScorecard,Amsterdam,"Develop and maintain executive balanced scorecards.,63000
+625,Data Analyst,CommunityDevelopment,The Hague,"Data for urban renewal and community projects.,48000
+626,Director of Data Architecture,Integration,Amsterdam,"Oversee data architecture for M&A integration.,102000
+627,Data Engineer,LegacyDataAccess,Amsterdam,"Provide access to data trapped in legacy systems.,66000
+628,Data Analyst,CommodityTrading,Rotterdam,"Analysis of commodity price trends and volatility.,58000
+629,Data Steward,DataQualityMetrics,The Hague,"Define and track data quality KPIs.,57000
+630,Junior Data Scientist,ModelValidation,Utrecht,"Validate and test models before production.,52000
+631,Data Scientist,SupplyChainDigitalTwin,Amsterdam,"Build a digital twin of the supply chain.,77000
+632,Data Engineer,DataAPIManagement,Rotterdam,"Develop and manage APIs for data access.,70000
+633,AI Engineer,GameAI,Amsterdam,"Develop AI for non-player characters (NPCs) in games.,76000
+634,BI Analyst,CustomerProfitability,Amsterdam,"Analyze customer profitability and segment value.,59000
+635,Data Analyst,EducationalOutcomes,The Hague,"Analyze factors influencing student educational outcomes.,49000
+636,Principal Data Scientist,StrategicProjects,Amsterdam,"Work on high-impact, strategic data science projects.",104000
+637,Data Engineer,DataVersionControl,Amsterdam,"Implement version control for data and models.,72000
+638,Data Scientist,PublicSafety,Amsterdam,"Data analysis for crime prevention and public safety.,70000
+639,Data Modeler,Industry4.0,Utrecht,"Data models for smart manufacturing and Industry 4.0.,65000
+640,Data Analyst,SubscriptionRenewals,Amsterdam,"Analyze drivers of subscription renewal.,54000
+641,Data Scientist,VoiceAnalytics,Amsterdam,"Analyze customer voice calls for insights.,73000
+642,Senior Data Engineer,DataLakeManagement,Amsterdam,"Manage and curate the enterprise data lake.,80000
+643,Product Data Analyst,FeatureRetention,Utrecht,"Analyze which features drive long-term retention.,61000
+644,BI Developer,RiskDashboard,The Hague,"Dashboards for financial and operational risk.,64000
+645,Data Analyst,EnergyEfficiency,Amsterdam,"Analyze data to improve building energy efficiency.,50000
+646,Head of Data Science,AIProducts,Amsterdam,"Lead data science for a suite of AI products.,106000
+647,Data Engineer,DataScienceTooling,Amsterdam,"Develop custom tools and scripts for data scientists.,70000
+648,Data Analyst,PatentAnalysis,The Hague,"Analyze patent data for trends and innovation.,55000
+649,Data Steward,ExternalData,The Hague,"Manage the acquisition and integration of external data.,59000
+650,Junior Data Engineer,DataPipelineMonitor,Utrecht,"Monitor and alert on pipeline performance.,44000
+651,Data Scientist,BehavioralEconomics,Amsterdam,"Apply behavioral economics models using data.,72000
+652,Data Engineer,DataGovernanceAPI,Rotterdam,"Build APIs for data governance and catalog services.,71000
+653,ML Engineer,ReinforcementLearning2,Amsterdam,"Apply RL to resource allocation problems.,80000
+654,BI Analyst,MarketingMix,Amsterdam,"Model the impact of different marketing channels.,60000
+655,Data Analyst,NonProfitImpact,The Hague,"Measure and report on non-profit program impact.,45000
+656,VP of Data Engineering,GlobalScale,Amsterdam,"Lead data engineering on a global scale.,121000
+657,Data Engineer,DataScienceWorkbench,Amsterdam,"Manage the data science workbench environment.,69000
+658,Data Scientist,AstrophysicsData,Amsterdam,"Analyze data from telescopes and satellites.,69000
+659,Data Modeler,SemanticWeb,Utrecht,"Design data for the semantic web (RDF, OWL).",62000
+660,Data Analyst,UserEngagement,Amsterdam,"Define and track user engagement metrics.,52000
+661,Data Scientist,CrossSell,Amsterdam,"Develop models for cross-selling and up-selling.,71000
+662,Analytics Engineer,DataProvenance,Rotterdam,"Track data provenance and origin.,66000
+663,NLP Engineer,DocumentAI,Utrecht,"Automate document processing and understanding.,75000
+664,BI Developer,CommissionReporting,Amsterdam,"Reporting on sales commissions and incentives.,61000
+665,Data Analyst,TrafficSafety,The Hague,"Analyze accident data to improve road safety.,50000
+666,Director of Data,DigitalTransformation,Amsterdam,"Lead data aspects of digital transformation.,100000
+667,Data Engineer,DataTiering,Amsterdam,"Implement automatic data tiering to optimize costs.,65000
+668,Data Analyst,ConsumerSentiment,Rotterdam,"Track overall consumer sentiment and confidence.,54000
+669,Data Governance Analyst,DataUsagePolicy,The Hague,"Develop and enforce data usage policies.,60000
+670,Junior Data Scientist,DataDrift,Utrecht,"Monitor and analyze model data drift.,51000
+671,Data Scientist,NetworkGrowth,Amsterdam,"Model growth dynamics of network-based businesses.,74000
+672,Data Engineer,DataArchitecture,Rotterdam,"Define and implement data architecture standards.,73000
+673,AI Engineer,CreativeTools,Amsterdam,"Develop AI-powered tools for creative professionals.,78000
+674,BI Analyst,OperationalEfficiency,Amsterdam,"Identify opportunities for operational efficiency gains.,58000
+675,Data Analyst,ArtsAttendance,The Hague,"Analyze museum and performance attendance data.,46000
+676,Chief Data Officer,PublicSector,The Hague,"CDO for a government ministry or agency.,115000
+677,Data Engineer,DataScienceInfraOps,Amsterdam,"Operations and support for data science infrastructure.,71000
+678,Data Scientist,Biomechanics,Amsterdam,"Analyze data from motion capture and sensors.,70000
+679,Data Modeler,XMLData,Utrecht,"Design and manage complex XML data structures.,60000
+680,Data Analyst,MarketSegmentation,Amsterdam,"Identify and analyze market segments.,53000
+681,Data Scientist,CustomerSupportAI2,Amsterdam,"Improve AI models for customer support automation.,72000
+682,Senior Data Engineer,DataSecurityArchitecture,Amsterdam,"Design security architecture for data platforms.,81000
+683,Product Data Analyst,UserSatisfaction,Utrecht,"Correlate feature usage with user satisfaction.,60000
+684,BI Developer,RegulatoryReporting2,The Hague,"Build reports for Basel III/IV, CRR, etc.",65000
+685,Data Analyst,SustainableInvesting,Amsterdam,"ESG data analysis for investment decisions.,56000
+686,Director of Machine Learning,AppliedAI,Amsterdam,"Focus on bringing ML models to production.,109000
+687,Data Engineer,DataScienceOnboarding,Utrecht,"Onboard new data scientists to tools and platforms.,66000
+688,Data Analyst,PensionRisk,Rotterdam,"Analyze risk within pension fund portfolios.,58000
+689,Data Steward,DataInventory,The Hague,"Maintain an inventory of all data assets.,56000
+690,Junior Data Analyst,DataQualityDashboards,Utrecht,"Build and maintain data quality dashboards.,40000
+691,Data Scientist,FraudPrevention,Amsterdam,"Develop proactive fraud prevention strategies.,76000
+692,Data Engineer,DataLineageManagement,Rotterdam,"Manage and improve data lineage documentation.,69000
+693,Computer Vision Engineer,RetailAnalytics,Amsterdam,"Analyze in-store customer behavior via video.,74000
+694,BI Analyst,SalesTerritory,Amsterdam,"Analyze and optimize sales territory design.,57000
+695,Data Analyst,HealthInequality,The Hague,"Research disparities in health outcomes.,48000
+696,VP of Data Science,CoreProduct,Amsterdam,"Embed data science into the core product.,123000
+697,Data Engineer,MLDataPipeline,Amsterdam,"Specialize in pipelines for ML training data.,72000
+698,Data Scientist,Oceanography,Amsterdam,"Analyze data from ocean sensors and satellites.,67000
+699,Data Modeler,JSONSchemas,Utrecht,"Design JSON schemas for API data interchange.,61000
+700,Data Analyst,CommunityEngagement,Amsterdam,"Measure community engagement on platforms.,51000
+701,Data Scientist,Personalization2,Amsterdam,"Real-time personalization for content delivery.,75000
+702,Analytics Engineer,DataObservability,Rotterdam,"Implement data observability tools and practices.,68000
+703,NLP Engineer,Summarization,Utrecht,"Develop text summarization models.,76000
+704,BI Developer,FinancialPerformance,Amsterdam,"Monthly and quarterly financial performance dashboards.,62000
+705,Data Analyst,PublicSpaceUsage,The Hague,"Analyze usage of parks and public spaces.,47000
+706,Head of Data Architecture,Enterprise,Amsterdam,"Define the long-term data architecture vision.,107000
+707,Data Engineer,DataDisasterRecovery,Amsterdam,"Plan and execute data disaster recovery drills.,67000
+708,Data Analyst,ConsumerInsights,Rotterdam,"Traditional market research data analysis.,55000
+709,Data Governance Analyst,DataOwnership2,The Hague,"Clarify and document data ownership.,59000
+710,Junior Data Scientist,HyperparameterOptimization,Utrecht,"Automate hyperparameter tuning for models.,53000
+711,Data Scientist,AlgorithmicTrading,Amsterdam,"Develop signals for algorithmic trading.,92000
+712,Data Engineer,RealTimeDataWarehouse,Rotterdam,"Build a real-time data warehouse.,77000
+713,ML Engineer,ModelServingOptimization,Amsterdam,"Optimize model serving for latency and cost.,75000
+714,BI Analyst,CustomerLifetimeValue,Amsterdam,"Calculate and track customer lifetime value.,59000
+715,Data Analyst,LibraryCollections,The Hague,"Analyze usage of library collections to guide acquisitions.,45000
+716,Principal Data Engineer,DataInnovation,Amsterdam,"Explore and prototype new data technologies.,106000
+717,Data Engineer,DataScienceSecurity,Amsterdam,"Secure the data science environment and models.,71000
+718,Data Analyst,TradeLogistics,Rotterdam,"Analyze international trade and logistics data.,56000
+719,Data Steward,DataStandards2,The Hague,"Enforce data naming and format standards.,55000
+720,Junior Data Engineer,DataBackupOps,Utrecht,"Operate and verify data backup procedures.,43000
+721,Data Scientist,UserGrowth2,Amsterdam,"Model factors driving user growth.,73000
+722,Data Engineer,DataContractTools,Rotterdam,"Develop tools for data contract management.,70000
+723,AI Engineer,PredictiveAnalyticsAI,Amsterdam,"Develop AI for general predictive analytics.,77000
+724,BI Analyst,ProductPerformance,Amsterdam,"Analyze the performance of individual products.,58000
+725,Data Analyst,ClimatePolicy,The Hague,"Analyze the potential impact of climate policies.,51000
+726,Director of Data,NewBusinessUnit,Amsterdam,"Establish data capabilities for a new division.,94000
+727,Data Engineer,DataScienceCollaboration2,Amsterdam,"Improve tools for collaboration among data scientists.,69000
+728,Data Scientist,PsychographicSegmentation,Amsterdam,"Segment users based on psychological traits.,71000
+729,Data Modeler,DataModelPatterns,Utrecht,"Catalog and promote reusable data model patterns.,63000
+730,Data Analyst,DigitalSubscription,Amsterdam,"Analyze digital subscription business models.,54000
+731,Data Scientist,NetworkOptimization2,Amsterdam,"Optimize content delivery networks (CDNs).,74000
+732,Senior Data Engineer,DataReliability,Rotterdam,"Improve the reliability of data pipelines.,83000
+733,Product Data Analyst,UserOnboarding2,Utrecht,"Optimize the new user onboarding experience.,61000
+734,BI Developer,BudgetVsActual,The Hague,"Dashboard for tracking budget vs. actual spending.,60000
+735,Data Analyst,SmartCitySensors,Amsterdam,"Analyze data from smart city sensors.,52000
+736,Head of Data Science,Research,Amsterdam,"Lead a team focused on research and development.,104000
+737,Data Engineer,DataScienceEnvironments2,Amsterdam,"Manage containerized environments for DS.,71000
+738,Data Analyst,RealEstateDevelopment,Rotterdam,"Feasibility analysis for real estate projects.,57000
+739,Data Steward,DataGlossary2,The Hague,"Maintain and evolve the business data glossary.,57000
+740,Junior Data Analyst,DataQualityAlerts,Utrecht,"Respond to data quality alerts and troubleshoot.,39000
+741,Data Scientist,AnomalyDetection3,Amsterdam,"Detect anomalies in user behavior.,74000
+742,Data Engineer,DataReplication2,Rotterdam,"Manage data replication for high availability.,70000
+743,Computer Vision Engineer,ARNavigation,Amsterdam,"Develop AR for navigation and wayfinding.,78000
+744,BI Analyst,SalesForecasting2,Amsterdam,"Improve accuracy of sales forecasts.,58000
+745,Data Analyst,SocialPrograms,The Hague,"Evaluate the effectiveness of social programs.,47000
+746,VP of Data,TechnologyFirst,Amsterdam,"Lead data for a technology-first company.,120000
+747,Data Engineer,DataScienceInfraScale,Amsterdam,"Scale infrastructure to support growing DS team.,73000
+748,Data Analyst,InvestmentPerformance,Rotterdam,"Performance attribution for investment portfolios.,59000
+749,Data Governance Analyst,DataAccessReview,The Hague,"Conduct regular reviews of data access permissions.,60000
+750,Junior Data Scientist,DataLabeling,Utrecht,"Manage data labeling projects and quality.,50000
+751,Data Scientist,CustomerChurn2,Amsterdam,"Develop advanced models for customer churn prediction.,72000
+752,Data Engineer,DataStreamingApps,Rotterdam,"Build applications on top of data streams.,72000
+753,ML Engineer,ProductionML,Amsterdam,"Maintain ML models in production environments.,76000
+754,BI Analyst,CustomerSegmentationBI,Amsterdam,"Create dashboards for customer segmentation analysis.,60000
+755,Data Analyst,NoiseControl,The Hague,"Data analysis for urban noise control measures.,49000
+756,Principal Data Scientist,MachineLearning,Amsterdam,"Lead complex machine learning projects.,103000
+757,Data Engineer,DataEncryption2,Amsterdam,"Implement advanced encryption for sensitive data.,71000
+758,Data Analyst,RetailTrends,Amsterdam,"Identify and analyze retail consumer trends.,53000
+759,Data Steward,DataQualityRules,The Hague,"Define and implement data quality business rules.,58000
+760,Junior Data Analyst,DataReportGeneration,Utrecht,"Automate the generation of routine reports.,40000
+761,Data Scientist,SearchAlgorithm,Amsterdam,"Improve core search ranking algorithms.,76000
+762,Analytics Engineer,DataTransformation2,Rotterdam,"Develop advanced data transformation logic.,67000
+763,NLP Engineer,SentimentAnalysis2,Utrecht,"Fine-grained sentiment analysis for specific domains.,75000
+764,BI Developer,ProjectCostTracking,Amsterdam,"Track project costs and variances.,59000
+765,Data Analyst,EnvironmentalImpact,The Hague,"Assess environmental impact of projects.,50000
+766,Director of Data Engineering,DataProducts,Amsterdam,"Lead engineering for data-as-a-product.,110000
+767,Data Engineer,DataSciencePipeline2,Amsterdam,"Build scalable pipelines for feature engineering.,72000
+768,Data Analyst,PatentTrends,The Hague,"Analyze trends in technology patents.,55000
+769,Data Steward,ThirdPartyData2,The Hague,"Govern the use of third-party data sources.,59000
+770,Junior Data Engineer,DataPipelineTesting,Utrecht,"Write tests for data pipeline components.,45000
+771,Data Scientist,DemandForecasting2,Amsterdam,"Demand forecasting for retail inventory.,71000
+772,Data Engineer,DataGovernanceTools,Rotterdam,"Evaluate and implement data governance software.,69000
+773,AI Engineer,Optimization2,Amsterdam,"AI for supply chain and logistics optimization.,78000
+774,BI Analyst,CustomerSupportMetrics,Amsterdam,"First response time, resolution time, CSAT.",57000
+775,Data Analyst,EducationPolicy,The Hague,"Data analysis for education policy development.,48000
+776,VP of Data Science,AIStrategy,Amsterdam,"Align data science with overall AI strategy.,122000
+777,Data Engineer,DataScienceTooling2,Amsterdam,"Build custom tooling to improve DS productivity.,70000
+778,Data Scientist,Neuroimaging,Amsterdam,"Analyze fMRI and other neuroimaging data.,76000
+779,Data Modeler,DataModelManagement,Utrecht,"Manage the lifecycle of data models.,64000
+780,Data Analyst,OnlineAdvertising,Amsterdam,"Analyze the performance of online ad campaigns.,54000
+781,Data Scientist,UserBehavior2,Amsterdam,"Model long-term user behavior patterns.,73000
+782,Senior Data Engineer,DataLakeOptimization2,Amsterdam,"Optimize data storage formats and partitioning.,82000
+783,Product Data Analyst,SubscriptionPricing,Utrecht,"Test and analyze different subscription pricing models.,62000
+784,BI Developer,ComplianceDashboard,The Hague,"Dashboard for tracking compliance status.,63000
+785,Data Analyst,WasteReduction,Amsterdam,"Analyze data to reduce waste in operations.,49000
+786,Head of Data,ScaleUp2,Amsterdam,"Lead data for a high-growth scale-up.,90000
+787,Data Engineer,IoTDataProcessing,Eindhoven,"Process high-volume IoT data streams.,74000
+788,Data Analyst,CreditPortfolio,Rotterdam,"Analyze the risk and performance of a credit portfolio.,57000
+789,Data Governance Analyst,DataPrivacy2,The Hague,"Implement data privacy by design.,61000
+790,Junior Data Scientist,ModelDebugging,Utrecht,"Help debug and fix issues with ML models.,52000
+791,Data Scientist,FraudStrategy,Amsterdam,"Develop overall fraud strategy and rules.,75000
+792,Data Engineer,DataSynchronization,Rotterdam,"Keep data synchronized across multiple systems.,68000
+793,Computer Vision Engineer,QualityInspection2,Eindhoven,"Automated visual inspection for electronics.,76000
+794,BI Analyst,SalesPerformance2,Amsterdam,"Regional sales performance analysis.,58000
+795,Data Analyst,CulturalFunding,The Hague,"Impact analysis of cultural funding programs.,46000
+796,Chief Data Officer,International,Amsterdam,"CDO for international operations.,127000
+797,Data Engineer,DataScienceIntegration2,Amsterdam,"Integrate model outputs into business applications.,71000
+798,Data Analyst,StudentPerformance,Amsterdam,"Analyze data to improve student outcomes.,50000
+799,Data Modeler,DataModelingStandards,Utrecht,"Set and enforce data modeling standards.,62000
+800,Data Analyst,CommunityFeedback,Amsterdam,"Analyze feedback from community platforms.,51000
+801,Data Scientist,AdTargeting2,Amsterdam,"Optimize ad targeting algorithms.,74000
+802,Analytics Engineer,DataLineage3,Rotterdam,"Improve the accuracy of automated data lineage.,67000
+803,NLP Engineer,ConversationalAI,Utrecht,"Improve conversational AI dialogue systems.,77000
+804,BI Developer,FinancialRatioAnalysis,Amsterdam,"Dashboards for financial ratio analysis.,61000
+805,Data Analyst,TrafficFlow,The Hague,"Optimize traffic light timing based on data.,51000
+806,Director of Data,DigitalBusiness,Amsterdam,"Lead data for a digitally-native business.,98000
+807,Data Engineer,DataTiering2,Amsterdam,"Implement intelligent data tiering policies.,66000
+808,Data Analyst,MarketResearch2,Rotterdam,"Analyze competitive market research reports.,55000
+809,Data Governance Analyst,DataRisk2,The Hague,"Assess and mitigate data-related risks.,60000
+810,Junior Data Analyst,DataQualityReporting,Utrecht,"Create reports on data quality status.,40000
+811,Data Scientist,NetworkAnalysis2,Amsterdam,"Analyze network data for insights.,73000
+812,Data Engineer,DataArchitecture2,Rotterdam,"Design data architecture for new business domains.,73000
+813,AI Engineer,AIForScience,Amsterdam,"Apply AI to scientific discovery problems.,79000
+814,BI Analyst,OperationalCosts,Amsterdam,"Analyze and report on operational costs.,58000
+815,Data Analyst,UrbanDevelopment,The Hague,"Data analysis for city planning and development.,50000
+816,Principal Data Engineer,DataSystems,Amsterdam,"Design the core data systems of the company.,105000
+817,Data Engineer,DataScienceSupport2,Amsterdam,"Provide infrastructure support to data scientists.,70000
+818,Data Scientist,BiochemicalData,Amsterdam,"Analyze data from biochemical assays.,71000
+819,Data Modeler,ConceptualModel2,Utrecht,"Create conceptual models for business domains.,59000
+820,Data Analyst,UserAcquisition2,Amsterdam,"Analyze the effectiveness of user acquisition channels.,53000
+821,Data Scientist,CustomerSupportAI3,Amsterdam,"Improve AI models for customer support.,72000
+822,Senior Data Engineer,DataSecurity2,Amsterdam,"Harden the security of the data platform.,80000
+823,Product Data Analyst,UserRetention2,Utrecht,"Analyze factors influencing user retention.,61000
+824,BI Developer,RegulatoryReporting3,The Hague,"Build reports for MiFID II, EMIR, etc.",64000
+825,Data Analyst,GreenInvesting,Amsterdam,"ESG analysis for green investment funds.,57000
+826,Director of ML,AIProducts2,Amsterdam,"Lead machine learning for product development.,108000
+827,Data Engineer,DataScienceOnboarding2,Utrecht,"Develop training for new data scientists.,65000
+828,Data Analyst,PensionAnalysis,Rotterdam,"Demographic analysis of pension scheme members.,56000
+829,Data Steward,DataLifecycle2,The Hague,"Manage the data lifecycle from creation to deletion.,57000
+830,Junior Data Analyst,DataVisualization,Utrecht,"Create basic visualizations and charts.,41000
+831,Data Scientist,FraudDetection3,Amsterdam,"Develop new methods for fraud detection.,75000
+832,Data Engineer,DataLineage4,Rotterdam,"Maintain complete and accurate data lineage.,70000
+833,Computer Vision Engineer,RetailCV,Amsterdam,"Computer vision for automated checkout.,77000
+834,BI Analyst,SalesTerritory2,Amsterdam,"Analyze the performance of sales territories.,57000
+835,Data Analyst,HealthOutcomes,The Hague,"Analyze public health data and outcomes.,49000
+836,VP of Data,ProductLed,Amsterdam,"Lead data for a product-led growth company.,118000
+837,Data Engineer,MLInfraOps,Amsterdam,"Operational support for ML infrastructure.,72000
+838,Data Scientist,MarineBiology,Amsterdam,"Analyze data from marine biology research.,68000
+839,Data Modeler,JSONAPIs,Utrecht,"Design data structures for JSON APIs.,61000
+840,Data Analyst,PlatformEngagement,Amsterdam,"Analyze engagement across a digital platform.,52000
+841,Data Scientist,Personalization3,Amsterdam,"Develop real-time personalization engines.,76000
+842,Analytics Engineer,DataQuality3,Rotterdam,"Implement data quality checks in dbt.,68000
+843,NLP Engineer,MultilingualSupport,Utrecht,"NLP for multilingual customer support.,76000
+844,BI Developer,CorporatePerformance,Amsterdam,"Overall corporate performance dashboards.,62000
+845,Data Analyst,PublicOpinion2,The Hague,"Analyze public opinion on current events.,48000
+846,Head of Data Architecture,Cloud,Amsterdam,"Define cloud data architecture strategy.,106000
+847,Data Engineer,DataBackup2,Amsterdam,"Design and test robust data backup strategies.,67000
+848,Data Analyst,ConsumerBehavior2,Rotterdam,"Analyze consumer panel data.,55000
+849,Data Governance Analyst,DataPolicy,The Hague,"Develop and communicate data policies.,59000
+850,Junior Data Scientist,ModelEvaluation,Utrecht,"Develop metrics for model evaluation.,52000
+851,Data Scientist,TradingStrategies,Amsterdam,"Backtest and develop quantitative trading strategies.,95000
+852,Data Engineer,RealTimeETL2,Rotterdam,"Build real-time ETL for operational reporting.,72000
+853,ML Engineer,ModelDeployment,Amsterdam,"Streamline model deployment processes.,75000
+854,BI Analyst,CustomerHealthScore,Amsterdam,"Develop and track customer health scores.,59000
+855,Data Analyst,LibraryUsage,The Hague,"Analyze digital library platform usage.,46000
+856,Principal Data Engineer,DataPlatform,Amsterdam,"Tech lead for the core data platform.,104000
+857,Data Engineer,DataScienceSecurity2,Amsterdam,"Security auditing for data science projects.,71000
+858,Data Analyst,InternationalTrade,Rotterdam,"Analyze export/import data.,56000
+859,Data Steward,DataClassification2,The Hague,"Classify data based on sensitivity and regulation.,58000
+860,Junior Data Engineer,DataOps,Utrecht,"Support DataOps practices and tools.,44000
+861,Data Scientist,GrowthAnalytics,Amsterdam,"Data science for user growth initiatives.,73000
+862,Data Engineer,DataContracts2,Rotterdam,"Implement data contracts for data products.,71000
+863,AI Engineer,AIArt,Amsterdam,"Explore AI-generated art and creative content.,77000
+864,BI Analyst,Productivity2,Amsterdam,"Analyze employee productivity tools and usage.,57000
+865,Data Analyst,ClimateChange,The Hague,"Data analysis for climate change research.,50000
+866,Director of Data,Technology,Amsterdam,"Lead data technology and infrastructure.,113000
+867,Data Engineer,DataScienceEnvironments3,Amsterdam,"Manage cloud-based DS environments.,70000
+868,Data Analyst,ConsumerConfidence,Rotterdam,"Track and analyze consumer confidence indices.,54000
+869,Data Governance Analyst,DataUsage,The Hague,"Monitor and report on data usage patterns.,60000
+870,Junior Data Scientist,FeatureEngineering,Utrecht,"Focus on manual and automated feature engineering.,53000
+871,Data Scientist,NetworkEffects,Amsterdam,"Model network effects in platform businesses.,74000
+872,Senior Data Engineer,DataReliability2,Rotterdam,"Improve data pipeline reliability and SLAs.,84000
+873,Product Data Analyst,UserSatisfaction2,Utrecht,"Conduct analysis to improve user satisfaction.,61000
+874,BI Developer,RiskManagement,The Hague,"Dashboards for operational risk management.,65000
+875,Data Analyst,SmartGrid,Amsterdam,"Analyze data from smart electrical grids.,53000
+876,Head of Data Science,AdvancedAnalytics,Amsterdam,"Lead a team focused on advanced analytics.,103000
+877,Data Engineer,DataScienceTooling3,Amsterdam,"Develop internal packages for data scientists.,71000
+878,Data Analyst,RealEstateMarket,Rotterdam,"Analysis of commercial real estate market.,58000
+879,Data Steward,DataGlossary3,The Hague,"Promote the use of the business data glossary.,56000
+880,Junior Data Analyst,DataQualityReview,Utrecht,"Perform regular reviews of data quality.,40000
+881,Data Scientist,AnomalyDetection4,Amsterdam,"Detect anomalies in financial market data.,78000
+882,Data Engineer,DataReplication3,Rotterdam,"Data replication for disaster recovery purposes.,69000
+883,Computer Vision Engineer,MedicalImaging2,Amsterdam,"3D medical image analysis.,81000
+884,BI Analyst,SalesForecasting3,Amsterdam,"Implement demand sensing for sales forecasts.,59000
+885,Data Analyst,SocialPolicy,The Hague,"Data analysis for social policy development.,48000
+886,VP of Data,GlobalData,Amsterdam,"Lead data initiatives on a global scale.,125000
+887,Data Engineer,DataScienceScale,Amsterdam,"Scale data science infrastructure for big data.,73000
+888,Data Analyst,InvestmentStrategy,Rotterdam,"Data analysis to support investment strategy.,60000
+889,Data Governance Analyst,DataAccessGovernance,The Hague,"Govern access to sensitive data.,61000
+890,Junior Data Scientist,ModelMonitoring2,Utrecht,"Build dashboards for model performance monitoring.,51000
+891,Data Scientist,CustomerChurn3,Amsterdam,"Predict churn for high-value customers.,73000
+892,Data Engineer,DataStreamingApps2,Rotterdam,"Develop applications for real-time data streams.,73000
+893,ML Engineer,ProductionML2,Amsterdam,"Manage the lifecycle of production ML models.,77000
+894,BI Analyst,CustomerJourney2,Amsterdam,"Analyze the customer journey across channels.,60000
+895,Data Analyst,NoiseMapping,The Hague,"Create noise maps for urban planning.,50000
+896,Principal Data Scientist,Innovation2,Amsterdam,"Work on innovative data science projects.,102000
+897,Data Engineer,DataEncryption3,Amsterdam,"Implement homomorphic encryption for secure analysis.,74000
+898,Data Analyst,RetailAnalytics2,Amsterdam,"Analyze foot traffic and in-store behavior.,54000
+899,Data Steward,DataQualityFramework,The Hague,"Develop a framework for measuring data quality.,59000
+900,Junior Data Analyst,ReportAutomation,Utrecht,"Automate the creation and distribution of reports.,41000
+901,Data Scientist,SearchRelevance2,Amsterdam,"Improve search relevance for e-commerce.,76000
+902,Analytics Engineer,DataTransformation3,Rotterdam,"Optimize data transformation performance.,68000
+903,NLP Engineer,TextClassification,Utrecht,"Develop models for text classification.,75000
+904,BI Developer,ProjectManagement2,Amsterdam,"Resource allocation and project tracking dashboards.,60000
+905,Data Analyst,EnvironmentalMonitoring,The Hague,"Monitor environmental data over time.,51000
+906,Director of Data Engineering,Infrastructure,Amsterdam,"Lead data infrastructure engineering.,109000
+907,Data Engineer,DataSciencePipeline3,Amsterdam,"Build pipelines for real-time feature generation.,73000
+908,Data Analyst,TechnologyTrends,The Hague,"Analyze trends in technology adoption.,55000
+909,Data Steward,ThirdPartyData3,The Hague,"Ensure quality of purchased third-party data.,60000
+910,Junior Data Engineer,DataPipelineMaintenance,Utrecht,"Maintain and update existing data pipelines.,45000
+911,Data Scientist,DemandForecasting3,Amsterdam,"Forecast demand for seasonal products.,72000
+912,Data Engineer,DataGovernancePlatform,Rotterdam,"Administer the data governance platform.,70000
+913,AI Engineer,Optimization3,Amsterdam,"AI for network routing optimization.,78000
+914,BI Analyst,CustomerSupportOps,Amsterdam,"Analyze support agent workload and efficiency.,58000
+915,Data Analyst,EducationReform,The Hague,"Data analysis to support education reform.,49000
+916,VP of Data Science,MLStrategy,Amsterdam,"Set the strategy for machine learning.,121000
+917,Data Engineer,DataScienceTooling4,Amsterdam,"Integrate best-of-breed data science tools.,71000
+918,Data Scientist,CognitiveNeuroscience,Amsterdam,"Model brain and cognitive functions.,75000
+919,Data Modeler,DataModelGovernance,Utrecht,"Govern the evolution of data models.,65000
+920,Data Analyst,DigitalMarketing2,Amsterdam,"Analyze performance of digital marketing campaigns.,55000
+921,Data Scientist,UserBehavior3,Amsterdam,"Model user lifecycle and engagement stages.,74000
+922,Senior Data Engineer,DataLakeArchitecture,Amsterdam,"Design the architecture of the data lake.,83000
+923,Product Data Analyst,FeatureAdoption2,Utrecht,"Analyze the adoption of new features.,62000
+924,BI Developer,ComplianceMonitoring,The Hague,"Monitor compliance with internal policies.,64000
+925,Data Analyst,WasteWater,Amsterdam,"Analyze data from wastewater treatment.,50000
+926,Head of Data,StartupGrowth,Amsterdam,"Be the first data hire in a growing startup.,85000
+927,Data Engineer,IoTDataAnalytics,Eindhoven,"Analytics on high-frequency IoT data.,75000
+928,Data Analyst,CreditRisk2,Rotterdam,"Develop early warning indicators for credit risk.,59000
+929,Data Governance Analyst,DataPrivacy3,The Hague,"Respond to data privacy requests (DSAR).,61000
+930,Junior Data Scientist,ABTesting2,Utrecht,"Design and analyze A/B tests for product features.,52000
+931,Data Scientist,FraudAnalytics,Amsterdam,"Deep analytics into fraud patterns and trends.,76000
+932,Data Engineer,DataSynchronization2,Rotterdam,"Synchronize data between cloud and on-prem systems.,69000
+933,Computer Vision Engineer,AutonomousSystems2,Amsterdam,"Perception for autonomous vehicles.,84000
+934,BI Analyst,SalesCompensation2,Amsterdam,"Analyze the effectiveness of compensation plans.,60000
+935,Data Analyst,CulturalDiversity,The Hague,"Analyze diversity and inclusion metrics.,47000
+936,Chief Data Officer,TechnologyCompany,Amsterdam,"CDO for a major technology firm.,135000
+937,Data Engineer,DataScienceIntegration3,Amsterdam,"Integrate ML models into customer-facing apps.,72000
+938,Data Analyst,StudentRetention,Amsterdam,"Analyze factors influencing student retention.,51000
+939,Data Modeler,DataModelingMethodology,Utrecht,"Define the company's data modeling methodology.,63000
+940,Data Analyst,OnlineCommunity,Amsterdam,"Analyze engagement in online communities.,52000
+941,Data Scientist,AdRevenue,Amsterdam,"Optimize ad revenue yield.,75000
+942,Analytics Engineer,DataLineage5,Rotterdam,"Ensure data lineage is accurate for compliance.,68000
+943,NLP Engineer,QuestionAnswering,Utrecht,"Develop QA systems for knowledge bases.,77000
+944,BI Developer,FinancialPlanning2,Amsterdam,"Dashboards for financial planning and analysis.,63000
+945,Data Analyst,TransportationPlanning,The Hague,"Data for long-term transportation planning.,51000
+946,Director of Data,DigitalServices,Amsterdam,"Lead data for digital service offerings.,99000
+947,Data Engineer,DataTiering3,Amsterdam,"Implement data lifecycle management automation.,67000
+948,Data Analyst,ConsumerResearch,Rotterdam,"Analyze focus group and survey data.,56000
+949,Data Governance Analyst,DataRisk3,The Hague,"Maintain a register of data risks.,60000
+950,Junior Data Analyst,DataQualityMetrics2,Utrecht,"Track and report on data quality metrics.,41000
+951,Data Scientist,NetworkTheory,Amsterdam,"Apply network theory to business problems.,73000
+952,Data Engineer,DataArchitecture3,Rotterdam,"Design data architecture for microservices.,74000
+953,AI Engineer,ScientificAI,Amsterdam,"AI for scientific computing and simulation.,80000
+954,BI Analyst,CostAnalysis,Amsterdam,"Analyze cost drivers and opportunities for savings.,59000
+955,Data Analyst,UrbanGreenness,The Hague,"Analyze data on urban green spaces.,49000
+956,Principal Data Engineer,DataSystems2,Amsterdam,"Design the next generation of data systems.,106000
+957,Data Engineer,DataScienceSupport3,Amsterdam,"L3 support for data science platform issues.,70000
+958,Data Scientist,GenomicMedicine,Amsterdam,"Data analysis for personalized medicine.,77000
+959,Data Modeler,LogicalModel2,Utrecht,"Create detailed logical data models.,60000
+960,Data Analyst,UserAcquisition3,Amsterdam,"LTV:CAC analysis for marketing channels.,54000
+961,Data Scientist,CustomerSupportAI4,Amsterdam,"Reduce customer support costs via AI.,73000
+962,Senior Data Engineer,DataSecurity3,Amsterdam,"Implement zero-trust security for data.,81000
+963,Product Data Analyst,UserRetention3,Utrecht,"Develop strategies to improve user retention.,62000
+964,BI Developer,RegulatoryReporting4,The Hague,"Build reports for insurance regulation (Solvency II).,65000
+965,Data Analyst,SustainableFinance,Amsterdam,"Green bond and sustainable finance analysis.,58000
+966,Director of ML,Research,Amsterdam,"Lead machine learning research efforts.,110000
+967,Data Engineer,DataScienceOnboarding3,Utrecht,"Create documentation and tutorials for DS platform.,66000
+968,Data Analyst,PensionForecasting,Rotterdam,"Demographic forecasting for pension obligations.,57000
+969,Data Steward,DataLifecycle3,The Hague,"Automate data lifecycle management.,58000
+970,Junior Data Analyst,DataVizDesign,Utrecht,"Design effective data visualizations.,42000
+971,Data Scientist,FraudDetection4,Amsterdam,"Advanced ML for first-party fraud.,77000
+972,Data Engineer,DataLineage6,Rotterdam,"Data lineage for regulatory compliance reporting.,71000
+973,Computer Vision Engineer,RetailSecurity,Amsterdam,"Loss prevention via computer vision.,75000
+974,BI Analyst,SalesTerritory3,Amsterdam,"Optimize sales territory alignment.,58000
+975,Data Analyst,PublicHealth2,The Hague,"Infectious disease tracking and analysis.,50000
+976,VP of Data,DataDriven,Amsterdam,"Instill a data-driven culture across the company.,117000
+977,Data Engineer,MLInfraScale,Amsterdam,"Scale ML infrastructure for training large models.,74000
+978,Data Scientist,Ecology,Amsterdam,"Analy ecological and biodiversity data.,67000
+979,Data Modeler,APIDataDesign,Utrecht,"Design data payloads for REST APIs.,61000
+980,Data Analyst,PlatformGrowth,Amsterdam,"Analyze metrics related to platform growth.,53000
+981,Data Scientist,Personalization4,Amsterdam,"Hyper-personalization for user experiences.,77000
+982,Analytics Engineer,DataQuality4,Rotterdam,"Implement data quality monitoring.,69000
+983,NLP Engineer,SentimentAnalysis3,Utrecht,"Real-time sentiment analysis for social media.,76000
+984,BI Developer,CorporateStrategy,Amsterdam,"Dashboards to support corporate strategy.,64000
+985,Data Analyst,PublicSafety2,The Hague,"Data analysis for emergency response planning.,49000
+986,Head of Data Architecture,DataMesh,Amsterdam,"Lead the implementation of data mesh.,108000
+987,Data Engineer,DataBackup3,Amsterdam,"Cloud-native data backup and recovery.,68000
+988,Data Analyst,ConsumerInsights2,Rotterdam,"Integrate POS data with consumer insights.,56000
+989,Data Governance Analyst,DataPolicy2,The Hague,"Develop data handling policies.,59000
+990,Junior Data Scientist,ModelInterpretability,Utrecht,"Develop tools to explain model predictions.,53000
+991,Data Scientist,QuantitativeResearch,Amsterdam,"Quant research for financial products.,90000
+992,Data Engineer,RealTimeProcessing,Rotterdam,"Build low-latency real-time processing systems.,73000
+993,ML Engineer,ModelOptimization,Amsterdam,"Optimize models for inference speed.,76000
+994,BI Analyst,CustomerSuccessBI,Amsterdam,"Customer health scores and success metrics.,60000
+995,Data Analyst,LibraryImpact,The Hague,"Measure the impact of library services.,45000
+996,Principal Data Engineer,DataInnovation2,Amsterdam,"Champion new data technologies and practices.,105000
+997,Data Engineer,DataScienceAudit,Amsterdam,"Conduct security audits of data science projects.,72000
+998,Data Analyst,TradeAnalysis,Rotterdam,"Analyze international trade agreements.,57000
+999,Data Steward,DataClassification3,The Hague,"Data classification for cloud migration.,59000
+1000,Junior Data Engineer,DataPipelineOps,Utrecht,"Day-to-day operation of data pipelines.",46000

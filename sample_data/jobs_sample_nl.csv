@@ -1,0 +1,6 @@
+id,title,company,location,description,salary
+1,Data Scientist,Acme BV,Amsterdam,"Machine learning, Python, SQL. Experience with sklearn and deployment.",65000
+2,Data Engineer,DataWorks,Rotterdam,"ETL, Airflow, Python, PostgreSQL, cloud experience.",60000
+3,Machine Learning Engineer,NeoTech,Utrecht,"Deep learning, PyTorch, model serving, Docker.",70000
+4,Business Intelligence Analyst,InsightCo,The Hague,"SQL, Tableau, stakeholder communication.",52000
+5,Data Analyst,NumbersNL,Eindhoven,"Python, pandas, Excel, visualization.",48000
